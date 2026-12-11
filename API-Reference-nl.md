@@ -2,112 +2,16 @@
 
 ---
 
-# API Referentie — Buddy™ Agent en MCP Server
+# API-referentie
 
-> Volledige API-documentatie voor de Buddy™ Agent, MCP-server en CLI-interface.
+Agent Skills is een bibliotheek met instructiebestanden. Er is geen eigen API, server of opdrachtregelprogramma, en er is geen openbare Buddy Agent-API.
 
-## MCP Server API
+Eerdere versies van deze pagina beschreven endpoints die niet bestaan. Om een agent aan echte gegevens te koppelen:
 
-### Vaardigheden Ophalen
+| | |
+|---|---|
+| [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp) | Google Ads-gegevens en -wijzigingen, voor elke MCP-client |
+| [google-ads-gemini-extension](https://github.com/itallstartedwithaidea/google-ads-gemini-extension) | Google Ads in Gemini CLI |
+| [claude-googleadsagent](https://github.com/itallstartedwithaidea/claude-googleadsagent) | Google Ads-plugin voor Claude Code |
 
-```typescript
-// Lijst van alle beschikbare vaardigheden
-GET /skills
-Response: {
-  skills: Skill[];
-  total: number;
-  categories: string[];
-}
-```
-
-### Vaardigheid Uitvoeren
-
-```typescript
-// Een specifieke vaardigheid uitvoeren
-POST /skills/:skillId/execute
-Body: {
-  input: Record<string, unknown>;
-  options?: {
-    model?: string;
-    timeout?: number;
-    verbose?: boolean;
-  }
-}
-Response: {
-  result: unknown;
-  metadata: {
-    skillId: string;
-    duration: number;
-    model: string;
-    tokensUsed: number;
-  }
-}
-```
-
-### Buddy™ Agent API
-
-```typescript
-// Buddy Agent initialiseren
-const buddy = new BuddyAgent({
-  apiKey: process.env.API_KEY,
-  model: "claude-sonnet",
-  skills: ["google-ads/*", "claude-mythos/*"],
-});
-
-// Taak uitvoeren
-const result = await buddy.run({
-  task: "Optimaliseer mijn Google Ads campagne",
-  context: { accountId: "123-456-7890" },
-});
-```
-
-## CLI Commando's
-
-| Commando | Beschrijving |
-|----------|-------------|
-| `buddy run <skill>` | Vaardigheid uitvoeren |
-| `buddy list` | Beschikbare vaardigheden tonen |
-| `buddy search <query>` | Vaardigheden zoeken |
-| `buddy audit <account>` | Google Ads account auditen |
-| `buddy config` | Configuratie beheren |
-| `buddy mcp:start` | MCP-server starten |
-
-## Configuratie
-
-```json
-{
-  "buddy": {
-    "defaultModel": "claude-sonnet",
-    "skillsPath": "./skills",
-    "maxConcurrency": 5,
-    "logging": {
-      "level": "info",
-      "output": "stdout"
-    },
-    "models": {
-      "fast": "claude-haiku",
-      "balanced": "claude-sonnet",
-      "powerful": "claude-opus"
-    }
-  }
-}
-```
-
-## Foutafhandeling
-
-| Foutcode | Beschrijving | Oplossing |
-|----------|-------------|-----------|
-| `SKILL_NOT_FOUND` | Vaardigheid niet gevonden | Controleer de naam |
-| `AUTH_FAILED` | Authenticatie mislukt | API-sleutel controleren |
-| `RATE_LIMITED` | Snelheidslimiet bereikt | Even wachten |
-| `EXECUTION_TIMEOUT` | Uitvoeringstijd overschreden | Timeout verhogen |
-
-## Gerelateerde Pagina's
-
-- 🏗️ [Architectuur](Architecture-nl) — Systeemontwerp
-- 📖 [Aan de Slag](Getting-Started-nl) — Installatie
-- ❓ [FAQ](FAQ-nl) — Veelgestelde vragen
-
----
-
-*Terug naar [Startpagina](Home-nl)*
+De opbouw van een skillbestand staat in [docs/skill-format.md](https://github.com/itallstartedwithaidea/agent-skills/blob/main/docs/skill-format.md).

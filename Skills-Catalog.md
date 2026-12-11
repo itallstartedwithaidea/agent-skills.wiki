@@ -1,194 +1,130 @@
-# Skills Catalog — 73+ Agent Skills™ Across 10 Categories
-
-The Agent Skills™ library contains **73+ production-ready skills** organized into **10 categories**. Each skill is a self-contained `SKILL.md` file that transforms your AI coding agent into a domain expert — providing structured instructions, trigger conditions, tool requirements, and platform compatibility metadata.
-
-Every skill listed below is compatible with **Claude Code**, **Cursor**, **OpenAI Codex**, and **Gemini CLI** unless otherwise noted.
-
-![Agent Skills™ Taxonomy](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/images/skills-taxonomy.png)
-
-> **Looking for a specific category?** Use the sidebar or jump to: [Google Ads](#google-ads) · [Software Development](#software-development) · [Web & Frontend](#web--frontend) · [AI Agent Engineering](#ai-agent-engineering) · [Infrastructure & DevOps](#infrastructure--devops) · [Scientific & Research](#scientific--research) · [Claude Mythos](#claude-mythos) · [Productivity & Low-Code](#productivity--low-code) · [Security](#security) · [Media & Creative](#media--creative)
+**[English](Skills-Catalog)** | [Français](Skills-Catalog-fr) | [Español](Skills-Catalog-es) | [中文](Skills-Catalog-zh) | [Nederlands](Skills-Catalog-nl) | [Русский](Skills-Catalog-ru) | [한국어](Skills-Catalog-ko)
 
 ---
+
+# Skills Catalog
+
+All 73 skills in 10 categories. Each link opens the skill file in the repository.
 
 ## Google Ads
 
-The flagship category powering [googleadsagent.ai™](https://googleadsagent.ai). These 12 skills cover the full lifecycle of Google Ads campaign management — from initial audit to ongoing optimization and reporting.
-
-> **Deep dive:** See [Google Ads Skills](Google-Ads-Skills) for detailed descriptions, workflows, and integration details.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [Google Ads Audit Engine](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/audit-engine/SKILL.md) | Comprehensive account audit covering structure, bidding, keywords, and ad copy | Claude Code, Cursor, Codex, Gemini |
-| [Campaign Builder](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/campaign-builder/SKILL.md) | Create new campaigns with optimal structure, targeting, and bidding strategy | Claude Code, Cursor, Codex, Gemini |
-| [Keyword Research](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/keyword-research/SKILL.md) | AI-powered keyword discovery, competition analysis, and bid estimation | Claude Code, Cursor, Codex, Gemini |
-| [Ad Copy Generator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/ad-copy-generator/SKILL.md) | Generate high-converting responsive search ads and display creatives | Claude Code, Cursor, Codex, Gemini |
-| [Bid Optimizer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/bid-optimizer/SKILL.md) | Real-time bid adjustments based on performance data and target ROAS/CPA | Claude Code, Cursor, Codex, Gemini |
-| [Budget Allocator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/budget-allocator/SKILL.md) | Intelligent budget distribution across campaigns based on performance | Claude Code, Cursor, Codex, Gemini |
-| [Quality Score Analyzer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/quality-score-analyzer/SKILL.md) | Diagnose and improve Quality Score across keywords and ad groups | Claude Code, Cursor, Codex, Gemini |
-| [Negative Keyword Manager](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/negative-keyword-manager/SKILL.md) | Identify wasted spend and build negative keyword lists | Claude Code, Cursor, Codex, Gemini |
-| [Performance Reporter](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/performance-reporter/SKILL.md) | Generate executive-level performance reports with insights and recommendations | Claude Code, Cursor, Codex, Gemini |
-| [Audience Targeting](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/audience-targeting/SKILL.md) | Build and refine audience segments for Display, Video, and Search campaigns | Claude Code, Cursor, Codex, Gemini |
-| [Landing Page Analyzer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/landing-page-analyzer/SKILL.md) | Audit landing pages for ad relevance, load speed, and conversion optimization | Claude Code, Cursor, Codex, Gemini |
-| [Competitor Intelligence](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/competitor-intelligence/SKILL.md) | Analyze competitor ad strategies, auction insights, and market positioning | Claude Code, Cursor, Codex, Gemini |
-
----
-
-## Software Development
-
-Battle-tested skills for professional software engineering workflows.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [Code Review](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-development/code-review/SKILL.md) | Structured code review following industry best practices and SOLID principles | Claude Code, Cursor, Codex, Gemini |
-| [Test Generator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-development/test-generator/SKILL.md) | Generate comprehensive unit, integration, and e2e tests with high coverage | Claude Code, Cursor, Codex, Gemini |
-| [Refactoring Advisor](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-development/refactoring-advisor/SKILL.md) | Identify code smells and execute safe, incremental refactoring operations | Claude Code, Cursor, Codex, Gemini |
-| [Debug Detective](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-development/debug-detective/SKILL.md) | Systematic debugging using binary search, hypothesis testing, and trace analysis | Claude Code, Cursor, Codex, Gemini |
-| [Architecture Reviewer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-development/architecture-reviewer/SKILL.md) | Evaluate system architecture for scalability, maintainability, and performance | Claude Code, Cursor, Codex, Gemini |
-| [Documentation Generator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-development/documentation-generator/SKILL.md) | Auto-generate API docs, READMEs, and inline documentation from source code | Claude Code, Cursor, Codex, Gemini |
-| [Migration Planner](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-development/migration-planner/SKILL.md) | Plan and execute framework, language, or database migrations safely | Claude Code, Cursor, Codex, Gemini |
-| [Performance Profiler](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-development/performance-profiler/SKILL.md) | Profile application performance, identify bottlenecks, and recommend fixes | Claude Code, Cursor, Codex, Gemini |
-
----
-
-## Web & Frontend
-
-Modern web development skills covering React, Next.js, accessibility, and performance optimization.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [React Architect](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/react-architect/SKILL.md) | Design scalable React component architectures with hooks, context, and state management | Claude Code, Cursor, Codex, Gemini |
-| [Next.js Builder](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/nextjs-builder/SKILL.md) | Build production Next.js applications with App Router, RSC, and edge rendering | Claude Code, Cursor, Codex, Gemini |
-| [CSS Systems](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/css-systems/SKILL.md) | Design scalable CSS architectures using Tailwind, CSS Modules, or styled-components | Claude Code, Cursor, Codex, Gemini |
-| [Accessibility Auditor](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/accessibility-auditor/SKILL.md) | WCAG 2.2 compliance auditing with automated fix suggestions | Claude Code, Cursor, Codex, Gemini |
-| [Web Performance](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/web-performance/SKILL.md) | Core Web Vitals optimization, bundle analysis, and rendering performance | Claude Code, Cursor, Codex, Gemini |
-| [UI Component Library](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/ui-component-library/SKILL.md) | Build reusable, accessible UI component libraries with Storybook and testing | Claude Code, Cursor, Codex, Gemini |
-
----
+| Skill | What it does |
+|---|---|
+| [Ad Copy Generation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/ad-copy-generation/SKILL.md) | The Ad Copy Generation skill produces high-performance responsive search ad (RSA) copy using AI-driven generation pipelines calibrated against millions of ad performance data points. |
+| [Audience Targeting](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/audience-targeting/SKILL.md) | The Audience Targeting skill orchestrates Google Ads' full audience ecosystem to reach the right users at every stage of the conversion funnel. |
+| [Budget Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/budget-optimization/SKILL.md) | The Budget Optimization skill applies AI-driven forecasting and portfolio theory to allocate advertising budgets across campaigns for maximum return. |
+| [Competitor Analysis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/competitor-analysis/SKILL.md) | The Competitor Analysis skill transforms Google Ads auction data into actionable competitive intelligence. |
+| [Conversion Tracking](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/conversion-tracking/SKILL.md) | The Conversion Tracking skill provides end-to-end management of Google Ads conversion measurement infrastructure. |
+| [Google Ads Account Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/google-ads-audit/SKILL.md) | The Google Ads Account Audit skill executes a comprehensive, pattern-driven analysis of any Google Ads account using a proprietary 1,000-pattern knowledge base. |
+| [Keyword Research](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/keyword-research/SKILL.md) | The Keyword Research skill delivers a systematic approach to keyword discovery, expansion, and optimization for Google Ads campaigns. |
+| [Landing Page Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/landing-page-audit/SKILL.md) | The Landing Page Audit skill performs comprehensive evaluations of post-click experiences, combining technical performance analysis with conversion rate optimization (CRO) assessment. |
+| [Performance Max Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/pmax-optimization/SKILL.md) | The Performance Max Optimization skill provides expert-level management of Google's most automated campaign type. |
+| [Quality Score Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/quality-score-optimization/SKILL.md) | The Quality Score Optimization skill provides a systematic framework for diagnosing, tracking, and improving Quality Score across every keyword in a Google Ads account. |
+| [Remarketing Strategy](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/remarketing-strategy/SKILL.md) | The Remarketing Strategy skill designs and implements cross-channel remarketing architectures that re-engage users at every stage of the conversion funnel. |
+| [Shopping Ads](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/shopping-ads/SKILL.md) | The Shopping Ads skill delivers end-to-end management of Google Shopping campaigns and Merchant Center product feeds. |
 
 ## AI Agent Engineering
 
-Skills for designing, building, and optimizing AI agent systems — the meta-skills that power Agent Skills™ itself.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [Agent Orchestrator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/agent-orchestrator/SKILL.md) | Design multi-agent systems with routing, delegation, and coordination patterns | Claude Code, Cursor, Codex, Gemini |
-| [Tool Calling Designer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/tool-calling-designer/SKILL.md) | Design effective tool schemas, error handling, and execution pipelines | Claude Code, Cursor, Codex, Gemini |
-| [Prompt Engineer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/prompt-engineer/SKILL.md) | Craft production-grade system prompts, few-shot examples, and chain-of-thought patterns | Claude Code, Cursor, Codex, Gemini |
-| [Memory Architect](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/memory-architect/SKILL.md) | Design agent memory systems — short-term, long-term, episodic, and semantic | Claude Code, Cursor, Codex, Gemini |
-| [Evaluation Framework](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/evaluation-framework/SKILL.md) | Build agent evaluation pipelines with metrics, benchmarks, and regression testing | Claude Code, Cursor, Codex, Gemini |
-| [RAG Pipeline](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/rag-pipeline/SKILL.md) | Build retrieval-augmented generation pipelines with vector stores and reranking | Claude Code, Cursor, Codex, Gemini |
-| [Guardrails Designer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/guardrails-designer/SKILL.md) | Implement safety guardrails, content filtering, and output validation | Claude Code, Cursor, Codex, Gemini |
-| [Fine-Tuning Advisor](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/fine-tuning-advisor/SKILL.md) | Guide fine-tuning decisions, dataset preparation, and training configuration | Claude Code, Cursor, Codex, Gemini |
-| [MCP Server Builder](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/mcp-server-builder/SKILL.md) | Build Model Context Protocol servers with tools, resources, and authentication | Claude Code, Cursor, Codex, Gemini |
-| [Agent Debugger](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/agent-debugger/SKILL.md) | Debug agent failures — hallucinations, tool errors, infinite loops, and context issues | Claude Code, Cursor, Codex, Gemini |
-
----
-
-## Infrastructure & DevOps
-
-Skills for cloud infrastructure, CI/CD pipelines, and operational excellence.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [CI/CD Pipeline](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure-devops/cicd-pipeline/SKILL.md) | Design and optimize CI/CD pipelines for GitHub Actions, GitLab CI, and Jenkins | Claude Code, Cursor, Codex, Gemini |
-| [Docker Architect](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure-devops/docker-architect/SKILL.md) | Build optimized Docker images, multi-stage builds, and compose configurations | Claude Code, Cursor, Codex, Gemini |
-| [Kubernetes Operator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure-devops/kubernetes-operator/SKILL.md) | Deploy and manage Kubernetes clusters, Helm charts, and custom operators | Claude Code, Cursor, Codex, Gemini |
-| [Cloudflare Workers](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure-devops/cloudflare-workers/SKILL.md) | Build and deploy edge compute applications on Cloudflare Workers | Claude Code, Cursor, Codex, Gemini |
-| [Terraform IaC](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure-devops/terraform-iac/SKILL.md) | Infrastructure as Code with Terraform — modules, state, and drift detection | Claude Code, Cursor, Codex, Gemini |
-| [Observability](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure-devops/observability/SKILL.md) | Implement logging, metrics, tracing, and alerting with OpenTelemetry | Claude Code, Cursor, Codex, Gemini |
-
----
-
-## Scientific & Research
-
-Skills for data science, academic research, and analytical workflows.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [Data Analyst](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/data-analyst/SKILL.md) | Exploratory data analysis, statistical testing, and visualization | Claude Code, Cursor, Codex, Gemini |
-| [Literature Reviewer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/literature-reviewer/SKILL.md) | Systematic literature review with citation management and synthesis | Claude Code, Cursor, Codex, Gemini |
-| [Hypothesis Tester](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/hypothesis-tester/SKILL.md) | Design experiments, select statistical tests, and interpret results | Claude Code, Cursor, Codex, Gemini |
-| [Bioinformatics](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/bioinformatics/SKILL.md) | Sequence analysis, protein structure prediction, and genomics pipelines | Claude Code, Cursor, Codex, Gemini |
-| [Climate Modeler](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/climate-modeler/SKILL.md) | Climate data analysis, time-series modeling, and environmental impact assessment | Claude Code, Cursor, Codex, Gemini |
-| [NLP Researcher](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/nlp-researcher/SKILL.md) | NLP pipeline design, model evaluation, and linguistic analysis | Claude Code, Cursor, Codex, Gemini |
-| [Research Paper Writer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/research-paper-writer/SKILL.md) | Structure, draft, and polish academic papers following journal guidelines | Claude Code, Cursor, Codex, Gemini |
-| [Lab Notebook](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/lab-notebook/SKILL.md) | Maintain structured digital lab notebooks with reproducible methodology | Claude Code, Cursor, Codex, Gemini |
-
----
+| Skill | What it does |
+|---|---|
+| [Continuous Learning](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/continuous-learning/SKILL.md) | Continuous Learning enables agents to automatically extract successful patterns from completed sessions and codify them into reusable skills, rules, and prompt refinements. |
+| [Entity Memory Management](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/entity-memory-management/SKILL.md) | Entity Memory Management is the systematic extraction, persistence, and retrieval of named entities across agent sessions, enabling long-term contextual awareness that transforms transient conversations into persistent relationships. |
+| [Knowledge Base Injection](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/knowledge-base-injection/SKILL.md) | Knowledge Base Injection is the technique of dynamically injecting domain expertise into an agent's context at the moment it is most relevant, using TF-IDF pattern matching and semantic scoring. |
+| [Long-Horizon Workflows](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/long-horizon-workflows/SKILL.md) | Long-Horizon Workflows enable AI agents to execute multi-hour, multi-phase autonomous pipelines that far exceed the scope of a single conversation turn. |
+| [MCP Server Creation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/mcp-server-creation/SKILL.md) | MCP Server Creation is the skill of building Model Context Protocol servers that expose tools, resources, and capabilities to AI agents through a standardized interface. |
+| [Memory Persistence](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/memory-persistence/SKILL.md) | Memory Persistence enables AI agents to maintain knowledge across sessions, transforming stateless inference calls into stateful, continuously improving systems. |
+| [Multi-Model Routing](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/multi-model-routing/SKILL.md) | Multi-Model Routing is the intelligent dispatch of agent tasks to the optimal model provider based on task characteristics, cost constraints, latency requirements, and availability. |
+| [Parallel Agent Orchestration](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/parallel-agent-orchestration/SKILL.md) | Parallel Agent Orchestration is the discipline of dispatching, coordinating, and aggregating results from multiple concurrent subagents to dramatically accelerate complex tasks. |
+| [Proactive Intelligence](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/proactive-intelligence/SKILL.md) | Proactive Intelligence enables agents to autonomously seek out external information — web searches, API re-pulls, data freshness checks — during analysis without waiting for explicit user requests |
+| [Token Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/ai-agent-engineering/token-optimization/SKILL.md) | Token Optimization is the systematic reduction of token expenditure across agent operations without sacrificing output quality. |
 
 ## Claude Mythos
 
-Original research from the [googleadsagent.ai™](https://googleadsagent.ai) engineering team. These 10 advanced techniques push the boundaries of what AI agents can do.
+| Skill | What it does |
+|---|---|
+| [Adversarial Resilience](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/adversarial-resilience/SKILL.md) | Adversarial Resilience is the practice of hardening AI agents against deliberate attacks — prompt injection, data exfiltration, sandbox escape, and unauthorized capability escalation. |
+| [Agent Instinct System](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/agent-instinct-system/SKILL.md) | The Agent Instinct System implements pre-cognitive reflexes — automatic safety checks and validations that fire before every code change, tool call, or output generation. |
+| [Anthropic Tool Mastery](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/anthropic-tool-mastery/SKILL.md) | Anthropic Tool Mastery is the definitive skill for leveraging Claude's native tool_use capability to its fullest potential. |
+| [Cognitive Scaffolding](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/cognitive-scaffolding/SKILL.md) | Cognitive Scaffolding structures an agent's context window using principles from cognitive science — primacy effects, recency bias, chunking, and attention allocation. |
+| [Context Engineering](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/context-engineering/SKILL.md) | Context Engineering is the discipline of maximizing agent output quality while minimizing token expenditure. |
+| [Multi-Harness Portability](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/multi-harness-portability/SKILL.md) | Multi-Harness Portability is the engineering discipline of writing agent skills, prompts, and configurations that work across every major AI coding harness — Claude Code, Cursor, Codex, Gemini CLI, OpenCode, and beyond. |
+| [Prompt Architecture](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/prompt-architecture/SKILL.md) | Prompt Architecture is the structural engineering of agent instructions. |
+| [Self-Healing Agents](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/self-healing-agents/SKILL.md) | Self-Healing Agents are autonomous systems that detect their own failure modes and self-correct without human intervention. |
+| [Session Archaeology](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/session-archaeology/SKILL.md) | Session Archaeology is the systematic excavation and analysis of past agent sessions to extract reusable patterns, identify recurring failure modes, and derive new skills from operational history. |
+| [Verification Loops](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/verification-loops/SKILL.md) | Verification Loops are systematic evaluation pipelines that validate agent outputs at every stage of execution. |
 
-> **Deep dive:** See [Claude Mythos](Claude-Mythos) for the philosophy, architecture, and detailed explanations behind each technique.
+## Software Development
 
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [Cognitive Scaffolding](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/cognitive-scaffolding/SKILL.md) | External thinking structures that extend the agent's working memory | Claude Code, Cursor, Codex, Gemini |
-| [Temporal Reasoning](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/temporal-reasoning/SKILL.md) | Structured time-aware reasoning for planning, scheduling, and forecasting | Claude Code, Cursor, Codex, Gemini |
-| [Adversarial Self-Critique](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/adversarial-self-critique/SKILL.md) | Internal red-teaming to catch errors, biases, and logical flaws before output | Claude Code, Cursor, Codex, Gemini |
-| [Metacognitive Monitoring](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/metacognitive-monitoring/SKILL.md) | Self-awareness of confidence levels, knowledge gaps, and reasoning quality | Claude Code, Cursor, Codex, Gemini |
-| [Analogical Transfer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/analogical-transfer/SKILL.md) | Cross-domain knowledge transfer through structured analogy mapping | Claude Code, Cursor, Codex, Gemini |
-| [Causal Reasoning](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/causal-reasoning/SKILL.md) | Distinguish correlation from causation using causal graphs and interventions | Claude Code, Cursor, Codex, Gemini |
-| [Socratic Decomposition](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/socratic-decomposition/SKILL.md) | Break complex problems into answerable sub-questions using Socratic method | Claude Code, Cursor, Codex, Gemini |
-| [Perspective Synthesis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/perspective-synthesis/SKILL.md) | Evaluate problems from multiple stakeholder perspectives simultaneously | Claude Code, Cursor, Codex, Gemini |
-| [Failure Mode Analysis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/failure-mode-analysis/SKILL.md) | Systematic identification and mitigation of potential failure modes | Claude Code, Cursor, Codex, Gemini |
-| [Emergent Abstraction](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/emergent-abstraction/SKILL.md) | Discover higher-order patterns and abstractions from concrete examples | Claude Code, Cursor, Codex, Gemini |
+| Skill | What it does |
+|---|---|
+| [Brainstorming](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-dev/brainstorming/SKILL.md) | Brainstorming is a Socratic design refinement skill that activates before any code is written. |
+| [Code Review](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-dev/code-review/SKILL.md) | Code Review enforces a structured pre-merge quality gate with a checklist-driven evaluation, severity-classified findings, and mandatory resolution tracking. |
+| [Executing Plans](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-dev/executing-plans/SKILL.md) | Executing Plans takes a written plan and drives it through batch execution with human checkpoints, progress tracking, and rollback capability. |
+| [Git Worktrees](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-dev/git-worktrees/SKILL.md) | Git Worktrees enables parallel development by maintaining multiple checked-out branches simultaneously in separate directories. |
+| [Subagent-Driven Development](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-dev/subagent-driven-development/SKILL.md) | Subagent-Driven Development dispatches each discrete task to a fresh subagent with a clean context window, then subjects the output to a two-stage review before merging. |
+| [Systematic Debugging](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-dev/systematic-debugging/SKILL.md) | Systematic Debugging replaces trial-and-error fixes with a disciplined four-phase root cause analysis process. |
+| [Test-Driven Development](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-dev/test-driven-development/SKILL.md) | Test-Driven Development enforces the RED-GREEN-REFACTOR discipline on every code change an agent produces. |
+| [Writing Plans](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/software-dev/writing-plans/SKILL.md) | Writing Plans decomposes any implementation task into a sequence of atomic steps, each completable in 2-5 minutes, with exact file paths, complete code blocks, and verification commands. |
 
----
+## Scientific & Research
+
+| Skill | What it does |
+|---|---|
+| [Bioinformatics](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/bioinformatics/SKILL.md) | Bioinformatics provides computational biology workflows for sequence analysis, protein structure prediction, single-cell RNA-seq with Scanpy, gene regulatory network inference, and pathway enrichment analysis. |
+| [Cheminformatics](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/cheminformatics/SKILL.md) | Cheminformatics provides computational chemistry workflows using RDKit for molecular property prediction, virtual screening, ADMET analysis, molecular docking preparation, and chemical space exploration. |
+| [Data Analysis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/data-analysis/SKILL.md) | Data Analysis provides a structured framework for statistical analysis using pandas, numpy, and scipy, with visualization through matplotlib, seaborn, and plotly. |
+| [Database Lookup](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/database-lookup/SKILL.md) | Database Lookup provides unified programmatic access to 78+ scientific and public databases spanning chemistry (PubChem, ChEMBL), biology (UniProt, COSMIC, Ensembl), clinical (ClinicalTrials.gov, FDA), economics (FRED, World Bank), and intellectual property (USPTO, EPO). |
+| [Geospatial Analysis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/geospatial-analysis/SKILL.md) | Geospatial Analysis provides workflows for satellite imagery processing, GIS operations with GeoPandas, spatial statistics, and Earth observation data analysis. |
+| [Machine Learning](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/machine-learning/SKILL.md) | Machine Learning provides end-to-end ML pipeline construction with PyTorch and scikit-learn, covering model selection, training, evaluation, interpretability, hyperparameter tuning, and experiment tracking. |
+| [Research Methodology](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/research-methodology/SKILL.md) | Research Methodology guides the agent through the complete scientific research lifecycle: hypothesis generation from literature gaps, experimental design with proper controls, systematic literature review, data collection protocols, and peer review preparation. |
+| [Scientific Writing](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/scientific-research/scientific-writing/SKILL.md) | Scientific Writing guides the production of research papers, abstracts, grant proposals, and supplementary materials with proper citation management, LaTeX formatting, and journal-specific template compliance. |
+
+## Web & Frontend
+
+| Skill | What it does |
+|---|---|
+| [Composition Patterns](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/composition-patterns/SKILL.md) | Composition Patterns teaches agents to build flexible, maintainable React components using compound components, state lifting, internal composition, and the elimination of boolean prop proliferation. |
+| [Edge Deployment](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/edge-deployment/SKILL.md) | Edge Deployment automates the deployment of frontend applications to Vercel and Cloudflare with auto-detection of 40+ frameworks, intelligent build configuration, and environment-specific settings. |
+| [React Best Practices](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/react-best-practices/SKILL.md) | React Best Practices codifies 40+ rules across 8 priority categories, from Critical (eliminating waterfalls, reducing bundle size) to Low-Medium (JavaScript micro-optimizations). |
+| [React Native Guidelines](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/react-native-guidelines/SKILL.md) | React Native Guidelines codifies 16 rules across 7 sections—Performance, Layout, Animation, Images, State, Architecture, and Platform—that prevent the most common pitfalls in cross-platform mobile development. |
+| [View Transitions](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/view-transitions/SKILL.md) | View Transitions implements the React View Transition API for seamless animated transitions between UI states and routes. |
+| [Web Design Guidelines](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/web-frontend/web-design-guidelines/SKILL.md) | Web Design Guidelines encodes 100+ rules covering accessibility, focus states, forms, animation, typography, images, performance, navigation, dark mode, touch targets, and internationalization. |
+
+## Infrastructure & DevOps
+
+| Skill | What it does |
+|---|---|
+| [CI/CD Pipelines](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure/ci-cd-pipelines/SKILL.md) | CI/CD Pipelines defines production-grade continuous integration and deployment workflows using GitHub Actions with wrangler deploy, link validation, HTML validation, and automated quality gates. |
+| [Cloudflare Workers](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure/cloudflare-workers/SKILL.md) | Cloudflare Workers provides comprehensive guidance for building edge-first applications using Durable Objects, KV, R2, D1, AI bindings, and Vectorize. |
+| [Configuration Management](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure/configuration-management/SKILL.md) | Configuration Management implements dynamic configuration with hot-reload capability, inspired by Nacos configuration management patterns. |
+| [Edge Rendering](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure/edge-rendering/SKILL.md) | Edge Rendering generates and serves dynamic pages at the network edge, eliminating origin round-trips for content that varies by city, service, or user segment. |
+| [Observability](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure/observability/SKILL.md) | Observability implements structured logging, distributed tracing, and error monitoring for Cloudflare Workers and edge applications. |
+| [Service Discovery](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/infrastructure/service-discovery/SKILL.md) | Service Discovery implements dynamic service registry, health check monitoring, and intelligent load balancing patterns inspired by Nacos for cloud-native applications. |
 
 ## Productivity & Low-Code
 
-Skills for automation, workflow optimization, and low-code development.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [Workflow Automator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity-low-code/workflow-automator/SKILL.md) | Design and implement automation workflows using Make, Zapier, or n8n | Claude Code, Cursor, Codex, Gemini |
-| [Spreadsheet Engineer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity-low-code/spreadsheet-engineer/SKILL.md) | Advanced spreadsheet formulas, pivot tables, and data transformation | Claude Code, Cursor, Codex, Gemini |
-| [API Integrator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity-low-code/api-integrator/SKILL.md) | Connect APIs, handle authentication, and build integration pipelines | Claude Code, Cursor, Codex, Gemini |
-| [Email Automation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity-low-code/email-automation/SKILL.md) | Design email sequences, templates, and automated trigger campaigns | Claude Code, Cursor, Codex, Gemini |
-| [No-Code App Builder](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity-low-code/no-code-app-builder/SKILL.md) | Build applications using Retool, Bubble, or Airtable without writing code | Claude Code, Cursor, Codex, Gemini |
-| [Meeting Optimizer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity-low-code/meeting-optimizer/SKILL.md) | Optimize meeting agendas, generate summaries, and track action items | Claude Code, Cursor, Codex, Gemini |
-
----
+| Skill | What it does |
+|---|---|
+| [AI Chat Studio](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity/ai-chat-studio/SKILL.md) | AI Chat Studio provides a multi-LLM chat orchestration framework with 300+ assistant presets, intelligent model routing, and conversation management. |
+| [Assistant Presets](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity/assistant-presets/SKILL.md) | Assistant Presets provides a framework for creating, testing, and deploying specialized AI assistant configurations for domain-specific tasks. |
+| [Batch Processing](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity/batch-processing/SKILL.md) | Batch Processing enables parallel AI task execution with progress tracking, error handling, rate limiting, and result aggregation. |
+| [Knowledge Base RAG](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity/knowledge-base-rag/SKILL.md) | Knowledge Base RAG implements the complete Retrieval-Augmented Generation pipeline: document ingestion, intelligent chunking, embedding generation, vector store indexing, semantic retrieval, and grounded response generation. |
+| [Low-Code Generation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity/low-code-generation/SKILL.md) | Low-Code Generation uses AI to produce forms, tables, dashboards, and workflow UIs from natural language descriptions or schema definitions. |
+| [Workflow Orchestration](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/productivity/workflow-orchestration/SKILL.md) | Workflow Orchestration provides a visual AI flow-building framework with MCP plugin support, conditional branching, parallel execution, and error recovery. |
 
 ## Security
 
-Skills for application security, vulnerability management, and compliance.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [Vulnerability Scanner](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/security/vulnerability-scanner/SKILL.md) | Automated vulnerability scanning with OWASP Top 10 coverage | Claude Code, Cursor, Codex, Gemini |
-| [Secrets Manager](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/security/secrets-manager/SKILL.md) | Detect leaked secrets, rotate credentials, and implement secure storage | Claude Code, Cursor, Codex, Gemini |
-| [Auth Architect](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/security/auth-architect/SKILL.md) | Design authentication and authorization systems — OAuth, RBAC, ABAC | Claude Code, Cursor, Codex, Gemini |
-| [Compliance Auditor](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/security/compliance-auditor/SKILL.md) | Audit codebases for SOC 2, GDPR, HIPAA, and PCI DSS compliance | Claude Code, Cursor, Codex, Gemini |
-
----
+| Skill | What it does |
+|---|---|
+| [Agent Security Scanning](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/security/agent-security-scanning/SKILL.md) | Agent Security Scanning detects vulnerabilities in AI-generated code before it reaches production. |
+| [CodeQL & Semgrep](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/security/codeql-semgrep/SKILL.md) | CodeQL & Semgrep integrates production-grade static analysis into agent workflows for deep vulnerability detection, custom rule authoring, and automated code review enforcement. |
+| [Sandbox Hardening](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/security/sandbox-hardening/SKILL.md) | Sandbox Hardening isolates agent execution environments using container sandboxing, permission boundaries, resource limits, and network segmentation. |
+| [Secret Protection](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/security/secret-protection/SKILL.md) | Secret Protection prevents credential leaks across the development lifecycle through `.env` scanning, pre-commit hooks, secret rotation policies, and runtime detection. |
 
 ## Media & Creative
 
-Skills for creative production, content generation, and media processing.
-
-| Skill | Description | Platforms |
-|-------|-------------|-----------|
-| [Image Generator](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/media-creative/image-generator/SKILL.md) | Generate marketing images, product mockups, and social media creatives | Claude Code, Cursor, Codex, Gemini |
-| [Video Script Writer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/media-creative/video-script-writer/SKILL.md) | Write video scripts for ads, tutorials, and promotional content | Claude Code, Cursor, Codex, Gemini |
-| [Content Repurposer](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/media-creative/content-repurposer/SKILL.md) | Transform content across formats — blog to video, podcast to article | Claude Code, Cursor, Codex, Gemini |
-
----
-
-## Platform Compatibility Matrix
-
-All 73+ skills are tested across the following platforms:
-
-| Platform | Version | Status | Notes |
-|----------|---------|--------|-------|
-| **Claude Code** | 1.0+ | Fully Supported | Native skill discovery via `/plugin` |
-| **Cursor** | 0.40+ | Fully Supported | Native skill discovery via `/add-plugin` |
-| **OpenAI Codex** | Latest | Fully Supported | Plugin-based installation |
-| **Gemini CLI** | Latest | Fully Supported | Extension-based installation |
-| **Windsurf** | Latest | Community Tested | Manual installation required |
-| **Aider** | 0.50+ | Community Tested | Manual installation required |
-| **Continue** | Latest | Community Tested | Manual installation required |
-
-> **Can't find your platform?** Agent Skills™ uses a standard `SKILL.md` format that works with any agent that reads markdown instruction files. See [Architecture — Skill Format Specification](Architecture#skill-format-specification) for details.
+| Skill | What it does |
+|---|---|
+| [ML Model Integration](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/media-creative/ml-model-integration/SKILL.md) | ML Model Integration provides workflows for discovering, evaluating, and deploying machine learning models from HuggingFace Hub. |
+| [Programmatic Video](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/media-creative/programmatic-video/SKILL.md) | Programmatic Video enables React-based video rendering with Remotion, where every frame is a React component and every animation is expressed in code. |
+| [Web Asset Generation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/media-creative/web-asset-generation/SKILL.md) | Web Asset Generation automates the creation of favicons, PWA icons, Open Graph images, social media meta tags, and Apple touch icons from a single source image or brand specification. |

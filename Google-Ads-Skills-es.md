@@ -2,115 +2,25 @@
 
 ---
 
-# Habilidades de Google Ads — Gestión de Campañas con IA
+# Habilidades de Google Ads
 
-12 habilidades especializadas que transforman tu agente IA en experto en Google Ads, capaz de crear, optimizar y auditar campañas publicitarias a gran escala.
+Las 12 habilidades de Google Ads. Describe la tarea con tus palabras y el agente carga la habilidad adecuada. Son instrucciones: para leer o cambiar una cuenta real, el agente también necesita una conexión a Google Ads, como [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp).
 
-## Vista General
+*Las descripciones están en inglés, igual que en los archivos.*
 
-Las habilidades de Google Ads cubren todo el ciclo de vida publicitario — desde la investigación de palabras clave hasta la auditoría de rendimiento. Cada habilidad codifica las mejores prácticas de Google y las estrategias probadas de expertos del sector.
+| Habilidad | Qué hace |
+|---|---|
+| [Ad Copy Generation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/ad-copy-generation/SKILL.md) | The Ad Copy Generation skill produces high-performance responsive search ad (RSA) copy using AI-driven generation pipelines calibrated against millions of ad performance data points. |
+| [Audience Targeting](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/audience-targeting/SKILL.md) | The Audience Targeting skill orchestrates Google Ads' full audience ecosystem to reach the right users at every stage of the conversion funnel. |
+| [Budget Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/budget-optimization/SKILL.md) | The Budget Optimization skill applies AI-driven forecasting and portfolio theory to allocate advertising budgets across campaigns for maximum return. |
+| [Competitor Analysis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/competitor-analysis/SKILL.md) | The Competitor Analysis skill transforms Google Ads auction data into actionable competitive intelligence. |
+| [Conversion Tracking](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/conversion-tracking/SKILL.md) | The Conversion Tracking skill provides end-to-end management of Google Ads conversion measurement infrastructure. |
+| [Google Ads Account Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/google-ads-audit/SKILL.md) | The Google Ads Account Audit skill executes a comprehensive, pattern-driven analysis of any Google Ads account using a proprietary 1,000-pattern knowledge base. |
+| [Keyword Research](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/keyword-research/SKILL.md) | The Keyword Research skill delivers a systematic approach to keyword discovery, expansion, and optimization for Google Ads campaigns. |
+| [Landing Page Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/landing-page-audit/SKILL.md) | The Landing Page Audit skill performs comprehensive evaluations of post-click experiences, combining technical performance analysis with conversion rate optimization (CRO) assessment. |
+| [Performance Max Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/pmax-optimization/SKILL.md) | The Performance Max Optimization skill provides expert-level management of Google's most automated campaign type. |
+| [Quality Score Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/quality-score-optimization/SKILL.md) | The Quality Score Optimization skill provides a systematic framework for diagnosing, tracking, and improving Quality Score across every keyword in a Google Ads account. |
+| [Remarketing Strategy](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/remarketing-strategy/SKILL.md) | The Remarketing Strategy skill designs and implements cross-channel remarketing architectures that re-engage users at every stage of the conversion funnel. |
+| [Shopping Ads](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/shopping-ads/SKILL.md) | The Shopping Ads skill delivers end-to-end management of Google Shopping campaigns and Merchant Center product feeds. |
 
-```mermaid
-graph LR
-    A[Investigación] --> B[Creación]
-    B --> C[Optimización]
-    C --> D[Análisis]
-    D --> A
-    
-    A --- A1[Keyword Research]
-    A --- A2[Audience Targeting]
-    B --- B1[Campaign Builder]
-    B --- B2[Ad Copy Generator]
-    B --- B3[Performance Max]
-    B --- B4[Shopping Campaigns]
-    C --- C1[Bid Strategy Optimizer]
-    C --- C2[Budget Allocator]
-    C --- C3[A/B Test Designer]
-    D --- D1[Conversion Tracking]
-    D --- D2[Script Automation]
-    D --- D3[Audit & Diagnostics]
-```
-
-## Habilidades Detalladas
-
-### 1. Campaign Builder
-**Nivel:** Avanzado | **Archivo:** `skills/google-ads/campaign-builder/SKILL.md`
-
-Crea campañas completas de Google Ads con estructura óptima: grupos de anuncios, palabras clave, extensiones y configuración de targeting. Maneja campañas de Búsqueda, Display, Video y App.
-
-### 2. Keyword Research
-**Nivel:** Intermedio | **Archivo:** `skills/google-ads/keyword-research/SKILL.md`
-
-Realiza investigación exhaustiva de palabras clave con análisis de volumen, competencia, CPC estimado e intención de búsqueda. Genera listas de palabras clave negativas.
-
-### 3. Ad Copy Generator
-**Nivel:** Intermedio | **Archivo:** `skills/google-ads/ad-copy-generator/SKILL.md`
-
-Redacta anuncios de texto optimizados respetando límites de caracteres, integrando llamadas a la acción efectivas y argumentos de venta únicos.
-
-### 4. Bid Strategy Optimizer
-**Nivel:** Avanzado | **Archivo:** `skills/google-ads/bid-strategy/SKILL.md`
-
-Analiza el rendimiento y recomienda la estrategia de puja óptima: CPA objetivo, ROAS objetivo, Maximizar conversiones o pujas manuales.
-
-### 5. Audience Targeting
-**Nivel:** Avanzado | **Archivo:** `skills/google-ads/audience-targeting/SKILL.md`
-
-Configura targeting de audiencia avanzado: audiencias similares, remarketing, segmentos personalizados, datos demográficos y targeting por intención.
-
-### 6. Performance Max
-**Nivel:** Avanzado | **Archivo:** `skills/google-ads/performance-max/SKILL.md`
-
-Crea y configura campañas Performance Max con grupos de assets, señales de audiencia y objetivos de conversión optimizados.
-
-### 7. Budget Allocator
-**Nivel:** Intermedio | **Archivo:** `skills/google-ads/budget-allocator/SKILL.md`
-
-Analiza el rendimiento por campaña y recomienda una distribución óptima del presupuesto para maximizar el retorno de inversión.
-
-### 8. A/B Test Designer
-**Nivel:** Intermedio | **Archivo:** `skills/google-ads/ab-test/SKILL.md`
-
-Diseña experimentos A/B rigurosos para anuncios, páginas de destino y estrategias de puja con cálculo de significancia estadística.
-
-### 9. Conversion Tracking
-**Nivel:** Avanzado | **Archivo:** `skills/google-ads/conversion-tracking/SKILL.md`
-
-Configura seguimiento de conversiones mediante Google Tag, API de conversiones del lado del servidor e integración con Google Analytics 4.
-
-### 10. Shopping Campaigns
-**Nivel:** Avanzado | **Archivo:** `skills/google-ads/shopping/SKILL.md`
-
-Crea y optimiza campañas de Google Shopping: feeds de productos, grupos de productos, pujas por prioridad y promociones.
-
-### 11. Script Automation
-**Nivel:** Experto | **Archivo:** `skills/google-ads/scripts/SKILL.md`
-
-Desarrolla scripts de Google Ads en JavaScript para automatizar tareas: informes, alertas, ajustes de pujas y gestión de feeds.
-
-### 12. Audit & Diagnostics
-**Nivel:** Experto | **Archivo:** `skills/google-ads/audit/SKILL.md`
-
-Realiza auditoría completa de la cuenta de Google Ads: estructura, calidad, rendimiento, oportunidades perdidas y recomendaciones de optimización.
-
-![Motor de auditoría](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/audit-engine.png)
-
-## Uso
-
-```bash
-# Activar todas las habilidades de Google Ads
-cp -r agent-skills/skills/google-ads/ .cursor/skills/
-
-# O a través del servidor MCP
-curl http://localhost:3000/skills/google-ads
-```
-
-## Ver También
-
-- [Catálogo de Habilidades](Skills-Catalog-es) — Todas las categorías
-- [Arquitectura](Architecture-es) — Funcionamiento interno
-- [Referencia de API](API-Reference-es) — Endpoints MCP
-
----
-
-*Volver al [Inicio](Home-es) | Impulsado por [googleadsagent.ai™](https://googleadsagent.ai)*
+[Primeros pasos](Getting-Started-es) · [Catálogo de habilidades](Skills-Catalog-es)

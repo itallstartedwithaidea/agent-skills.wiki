@@ -2,83 +2,23 @@
 
 ---
 
-# Claude Mythos — Geavanceerde Agent Technieken
+# Claude Mythos
 
-> 10 vaardigheden die de grenzen verleggen van wat AI-agents kunnen bereiken met geavanceerde prompt-engineering en agentische patronen.
+Tien skills over het structureren van prompts, context, controles en herstel bij AI-agents.
 
-## Wat is Claude Mythos?
+*De beschrijvingen zijn in het Engels, net als in de bestanden.*
 
-Claude Mythos is een verzameling geavanceerde technieken voor het bouwen van krachtigere AI-agents. Deze vaardigheden zijn gebaseerd op diepgaand onderzoek naar agentgedrag, reasoning-patronen en meta-cognitieve strategieën.
+| Skill | Wat het doet |
+|---|---|
+| [Adversarial Resilience](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/adversarial-resilience/SKILL.md) | Adversarial Resilience is the practice of hardening AI agents against deliberate attacks — prompt injection, data exfiltration, sandbox escape, and unauthorized capability escalation. |
+| [Agent Instinct System](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/agent-instinct-system/SKILL.md) | The Agent Instinct System implements pre-cognitive reflexes — automatic safety checks and validations that fire before every code change, tool call, or output generation. |
+| [Anthropic Tool Mastery](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/anthropic-tool-mastery/SKILL.md) | Anthropic Tool Mastery is the definitive skill for leveraging Claude's native tool_use capability to its fullest potential. |
+| [Cognitive Scaffolding](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/cognitive-scaffolding/SKILL.md) | Cognitive Scaffolding structures an agent's context window using principles from cognitive science — primacy effects, recency bias, chunking, and attention allocation. |
+| [Context Engineering](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/context-engineering/SKILL.md) | Context Engineering is the discipline of maximizing agent output quality while minimizing token expenditure. |
+| [Multi-Harness Portability](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/multi-harness-portability/SKILL.md) | Multi-Harness Portability is the engineering discipline of writing agent skills, prompts, and configurations that work across every major AI coding harness — Claude Code, Cursor, Codex, Gemini CLI, OpenCode, and beyond. |
+| [Prompt Architecture](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/prompt-architecture/SKILL.md) | Prompt Architecture is the structural engineering of agent instructions. |
+| [Self-Healing Agents](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/self-healing-agents/SKILL.md) | Self-Healing Agents are autonomous systems that detect their own failure modes and self-correct without human intervention. |
+| [Session Archaeology](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/session-archaeology/SKILL.md) | Session Archaeology is the systematic excavation and analysis of past agent sessions to extract reusable patterns, identify recurring failure modes, and derive new skills from operational history. |
+| [Verification Loops](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/verification-loops/SKILL.md) | Verification Loops are systematic evaluation pipelines that validate agent outputs at every stage of execution. |
 
-```mermaid
-graph TD
-    A[Claude Mythos] --> B[Prompt Engineering]
-    A --> C[Agent Orchestration]
-    A --> D[Meta-Cognition]
-    B --> B1[Mythic Prompting]
-    B --> B2[Chain-of-Thought]
-    C --> C1[Multi-Agent]
-    C --> C2[Tool Use Patterns]
-    D --> D1[Reflection Loops]
-    D --> D2[Memory Architecture]
-```
-
-## Vaardigheden Overzicht
-
-### Mythic Prompt Engineering
-Geavanceerde prompt-constructietechnieken die verder gaan dan standaard prompt-engineering.
-
-**Kernconcepten:**
-- Gelaagde instructiestructuren
-- Contextrijke system-prompts
-- Dynamische prompt-samenstelling
-
-### Agent Orchestration
-Coördinatie van meerdere AI-agents voor complexe taken.
-
-**Patronen:**
-- Supervisor-worker architectuur
-- Peer-to-peer agent communicatie
-- Taakdecompositie en -verdeling
-
-### Context Window Mastery
-Technieken voor het optimaal benutten van het contextvenster.
-
-- Prioritering van informatie
-- Progressieve context-uitbreiding
-- Context-compressiestrategieën
-
-### Reflection Loops
-Zelfreflectie en iteratieve verbetering van agent-output.
-
-- Zelfkritiek en -correctie
-- Meervoudige revisiepassen
-- Kwaliteitsbewaking
-
-### Memory Architecture
-Langetermijngeheugen voor agents die verder gaat dan het contextvenster.
-
-- Episodisch geheugen
-- Semantisch geheugen
-- Procedureel geheugen
-
-### Meta-Cognitive Strategies
-Het vermogen van een agent om bewust te zijn van zijn eigen redeneerproces.
-
-- Onzekerheidskwantificering
-- Strategieselectie
-- Zelfmonitoring
-
-## Toepassing in de Praktijk
-
-Deze technieken worden door de Buddy™ Agent gebruikt om complexe taken te decomposeren, de juiste vaardigheden te selecteren en resultaten te verifiëren.
-
-## Gerelateerde Pagina's
-
-- 📚 [Vaardigheden Catalogus](Skills-Catalog-nl) — Alle vaardigheden
-- 🎯 [Google Ads Vaardigheden](Google-Ads-Skills-nl) — Campagnebeheer
-- 🏗️ [Architectuur](Architecture-nl) — Systeemontwerp
-
----
-
-*Terug naar [Startpagina](Home-nl)*
+[Aan de slag](Getting-Started-nl) · [Skillcatalogus](Skills-Catalog-nl)

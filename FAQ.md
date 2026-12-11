@@ -22,7 +22,7 @@ Agent Skills™ is not a prompt library. Key differences:
 
 ### Is Agent Skills™ free?
 
-Yes. Agent Skills™ is open source under the MIT License. You can use, modify, and distribute the skills freely. The [googleadsagent.ai™](https://googleadsagent.ai) platform (which uses these skills in production) has its own pricing tiers — see [API Reference — Rate Limits](API-Reference#rate-limits--quotas).
+Yes. Agent Skills™ is open source under the MIT License. You can use, modify, and distribute the skills freely. The [googleadsagent.ai™](https://googleadsagent.ai) platform (which uses these skills in production) has its own pricing.
 
 ### Who maintains Agent Skills™?
 
@@ -36,51 +36,27 @@ Agent Skills™ is the open-source skills library. [googleadsagent.ai™](https:
 
 ## Installation
 
-### How do I install Agent Skills™ on Cursor?
-
-Run this command in Cursor:
-
-```bash
-/add-plugin agent-skills
-```
-
-For detailed instructions, see [Getting Started](Getting-Started).
-
 ### How do I install Agent Skills™ on Claude Code?
 
-Run this command in Claude Code:
-
-```bash
-/plugin install agent-skills
+```
+/plugin marketplace add itallstartedwithaidea/agent-skills
+/plugin install google-ads-skills@googleadsagent-skills
 ```
 
-### How do I install Agent Skills™ on Codex?
+### How do I install Agent Skills™ on Cursor, Codex or Gemini CLI?
 
 ```bash
-codex plugins install itallstartedwithaidea/agent-skills
-```
-
-### How do I install Agent Skills™ on Gemini CLI?
-
-```bash
-gemini extensions install agent-skills
+npx skills add itallstartedwithaidea/agent-skills
 ```
 
 ### Can I install Agent Skills™ manually?
 
-Yes. Clone the repository and copy the skills to your platform's skill directory:
-
-```bash
-git clone https://github.com/itallstartedwithaidea/agent-skills.git
-cp -r agent-skills/skills/ ~/.cursor/skills/agent-skills/
-```
-
-See [Getting Started — Manual Installation](Getting-Started#manual-installation) for platform-specific paths.
+Yes. Copy the skill folders into your agent's skills folder. See [Getting Started](Getting-Started#by-hand).
 
 ### How do I update Agent Skills™?
 
 ```bash
-npx skills update itallstartedwithaidea/agent-skills
+npx skills update
 ```
 
 Or pull the latest from Git:
@@ -229,7 +205,7 @@ A skill can only provide instructions — it cannot force an agent to bypass its
 
 ### How are secrets handled?
 
-Agent Skills™ never stores or transmits secrets. OAuth tokens for the Google Ads API are managed by the agent platform's native authentication system. See [API Reference — Authentication](API-Reference#authentication).
+Agent Skills™ never stores or transmits secrets. OAuth tokens for the Google Ads API are managed by the agent platform's native authentication system.
 
 ---
 

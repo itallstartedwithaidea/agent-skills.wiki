@@ -2,119 +2,61 @@
 
 ---
 
-# Primeros Pasos con Agent Skills™
+# Primeros pasos
 
-Esta guía te acompaña en la instalación, configuración y primer uso de Agent Skills™ en tu IDE.
+## Requisitos
 
-## Requisitos Previos
-
-- **Node.js** 18+ y **npm** 9+
-- Un IDE compatible con agentes IA (Cursor, Windsurf, VS Code + Copilot)
-- Git instalado en tu sistema
-- (Opcional) Clave API de Claude para las habilidades Claude Mythos
+Un agente de IA que lea archivos `SKILL.md`, como Claude Code, Cursor, Codex o Gemini CLI. El método `npx` también necesita Node.js 18 o posterior.
 
 ## Instalación
 
-### Método 1: Clon de Git (Recomendado)
+### Claude Code
+
+Añade este repositorio como marketplace e instala los conjuntos que quieras:
+
+```
+/plugin marketplace add itallstartedwithaidea/agent-skills
+/plugin install google-ads-skills@googleadsagent-skills
+```
+
+`ai-agent-engineering-skills`, `mythos-skills`, `software-dev-skills`, `security-skills`, o todo: `all-skills`.
+
+### Cursor, Codex, Gemini CLI y otros
+
+Ejecuta esto en tu proyecto. Pregunta qué habilidades instalar y para qué agentes:
+
+```bash
+npx skills add itallstartedwithaidea/agent-skills
+```
+
+### A mano
+
+Copia las carpetas directamente en la carpeta de habilidades de tu agente, en un solo nivel:
 
 ```bash
 git clone https://github.com/itallstartedwithaidea/agent-skills.git
-cd agent-skills
-npm install
+mkdir -p ~/.claude/skills
+cp -r agent-skills/skills/*/* ~/.claude/skills/
 ```
 
-### Método 2: Paquete NPM
+## Pruébalo
+
+Abre una sesión nueva y pide:
+
+> Audita mi cuenta de Google Ads y enumera el gasto desperdiciado.
+
+## Actualizar
 
 ```bash
-npm install -g @agent-skills/cli
-agent-skills init mi-proyecto
+npx skills update
 ```
 
-### Método 3: Servidor MCP
-
-```bash
-npm install -g @agent-skills/mcp-server
-agent-skills-mcp --port 3000
+```
+/plugin marketplace update googleadsagent-skills
 ```
 
-## Configuración
+## Si no se usa una habilidad
 
-Crea un archivo `.agent-skills.yml` en la raíz de tu proyecto:
+Comprueba que cada habilidad esté en `<carpeta>/<nombre>/SKILL.md` y abre una sesión nueva. También puedes nombrar la habilidad en tu petición.
 
-```yaml
-version: "1.0"
-skills:
-  - google-ads/*
-  - claude-mythos/*
-agent:
-  model: claude-sonnet-4
-  audit: true
-mcp:
-  enabled: true
-  port: 3000
-```
-
-## Inicio Rápido {#quick-start}
-
-### Paso 1: Activar las Habilidades
-
-En Cursor, añade las habilidades al directorio `.cursor/skills/`:
-
-```bash
-cp -r agent-skills/skills/ .cursor/skills/
-```
-
-### Paso 2: Probar una Habilidad
-
-Abre tu IDE y pide a tu agente:
-
-> «Crea una campaña de Google Ads de Búsqueda con las mejores prácticas para un e-commerce de zapatos.»
-
-El agente cargará automáticamente la habilidad **Google Ads Campaign Builder** y generará una campaña optimizada.
-
-### Paso 3: Usar el Servidor MCP
-
-```bash
-npm run mcp:start
-```
-
-El servidor expone las habilidades mediante el protocolo MCP, permitiendo que cualquier cliente compatible acceda a ellas.
-
-## Estructura del Proyecto
-
-```
-agent-skills/
-├── skills/                  # Biblioteca de habilidades
-│   ├── google-ads/          # Habilidades Google Ads (12)
-│   ├── claude-mythos/       # Habilidades Claude Mythos (10)
-│   ├── ai-engineering/      # Ingeniería IA (10)
-│   └── ...                  # Otras categorías
-├── buddy-agent/             # Agente orquestador Buddy™
-├── mcp-server/              # Servidor MCP
-├── audit-engine/            # Motor de auditoría
-└── docs/                    # Documentación
-```
-
-## Verificación de la Instalación
-
-```bash
-# Verificar que todo funciona
-npm test
-
-# Ejecutar la auditoría de habilidades
-npm run audit
-
-# Iniciar en modo desarrollo
-npm run dev
-```
-
-## Próximos Pasos
-
-- Explora el [Catálogo de Habilidades](Skills-Catalog-es) para descubrir todas las habilidades
-- Revisa las [Habilidades de Google Ads](Google-Ads-Skills-es) para gestión de campañas
-- Consulta la [Arquitectura](Architecture-es) para entender el funcionamiento interno
-- Lee la [Referencia de API](API-Reference-es) para la integración MCP
-
----
-
-*Volver al [Inicio](Home-es) | Impulsado por [googleadsagent.ai™](https://googleadsagent.ai)*
+[Catálogo de habilidades](Skills-Catalog-es) · [Habilidades de Google Ads](Google-Ads-Skills-es)

@@ -2,100 +2,61 @@
 
 ---
 
-# Aan de Slag met Agent Skills™
-
-> Leer hoe u Agent Skills™ installeert, configureert en uw eerste AI-agentvaardigheden uitvoert.
+# Aan de slag
 
 ## Vereisten
 
-| Vereiste | Versie | Doel |
-|----------|--------|------|
-| Node.js | ≥ 18.0 | Runtime-omgeving |
-| npm/pnpm | ≥ 9.0 | Pakketbeheer |
-| Git | ≥ 2.40 | Versiebeheer |
-| AI-provider API-sleutel | — | Claude, OpenAI of Gemini |
+Een AI-agent die `SKILL.md`-bestanden leest, zoals Claude Code, Cursor, Codex of Gemini CLI. Voor de `npx`-methode is ook Node.js 18 of nieuwer nodig.
 
-## Installatie
+## Installeren
+
+### Claude Code
+
+Voeg deze repository toe als marketplace en installeer de sets die je wilt:
+
+```
+/plugin marketplace add itallstartedwithaidea/agent-skills
+/plugin install google-ads-skills@googleadsagent-skills
+```
+
+`ai-agent-engineering-skills`, `mythos-skills`, `software-dev-skills`, `security-skills`, of alles: `all-skills`.
+
+### Cursor, Codex, Gemini CLI en andere
+
+Voer dit uit in je project. Je kiest welke skills je installeert en voor welke agents:
 
 ```bash
-# Stap 1: Repository klonen
+npx skills add itallstartedwithaidea/agent-skills
+```
+
+### Handmatig
+
+Kopieer de mappen rechtstreeks naar de skillmap van je agent, één niveau diep:
+
+```bash
 git clone https://github.com/itallstartedwithaidea/agent-skills.git
-cd agent-skills
-
-# Stap 2: Afhankelijkheden installeren
-npm install
-
-# Stap 3: Omgevingsvariabelen instellen
-cp .env.example .env
-# Bewerk .env met uw API-sleutels
+mkdir -p ~/.claude/skills
+cp -r agent-skills/skills/*/* ~/.claude/skills/
 ```
 
-## Snel Starten
+## Probeer het
 
-### Optie A: Als MCP-server
+Start een nieuwe sessie en vraag:
+
+> Controleer mijn Google Ads-account en geef een lijst van verspilde uitgaven.
+
+## Bijwerken
 
 ```bash
-npm run mcp:start
+npx skills update
 ```
 
-Voeg toe aan uw `mcp_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "agent-skills": {
-      "command": "node",
-      "args": ["./dist/mcp-server.js"]
-    }
-  }
-}
+```
+/plugin marketplace update googleadsagent-skills
 ```
 
-### Optie B: Direct gebruik in Cursor
+## Als een skill niet wordt gebruikt
 
-Kopieer de gewenste `SKILL.md`-bestanden naar uw `.cursor/skills/`-map:
+Controleer of elke skill in `<map>/<naam>/SKILL.md` staat en start een nieuwe sessie. Je kunt de skill ook bij naam noemen.
 
-```bash
-cp skills/google-ads/*.md ~/.cursor/skills/
-```
-
-## Uw Eerste Vaardigheid Laden
-
-```mermaid
-sequenceDiagram
-    participant U as Gebruiker
-    participant A as AI Agent
-    participant S as Skill Loader
-    participant SK as SKILL.md
-
-    U->>A: "Optimaliseer mijn Google Ads campagne"
-    A->>S: loadSkill("google-ads-optimizer")
-    S->>SK: Lees SKILL.md
-    SK-->>A: Instructies + context
-    A-->>U: Geoptimaliseerd campagneplan
-```
-
-## Projectstructuur
-
-```
-agent-skills/
-├── skills/           # Alle SKILL.md bestanden
-│   ├── google-ads/   # Google Ads vaardigheden (12)
-│   ├── claude-mythos/# Claude Mythos technieken (10)
-│   └── ...           # Overige categorieën
-├── src/              # Broncode
-│   ├── mcp-server.ts # MCP-server implementatie
-│   └── buddy/        # Buddy™ Agent
-├── tests/            # Testbestanden
-└── docs/             # Documentatie
-```
-
-## Volgende Stappen
-
-- 📚 [Vaardigheden Catalogus](Skills-Catalog-nl) — Bekijk alle beschikbare vaardigheden
-- 🏗️ [Architectuur](Architecture-nl) — Begrijp hoe het werkt
-- 📖 [API Referentie](API-Reference-nl) — Volledige API-documentatie
-
----
-
-*Terug naar [Startpagina](Home-nl)*
+[Skillcatalogus](Skills-Catalog-nl) · [Google Ads-skills](Google-Ads-Skills-nl)

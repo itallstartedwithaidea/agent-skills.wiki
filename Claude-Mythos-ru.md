@@ -2,83 +2,23 @@
 
 ---
 
-# Claude Mythos — Продвинутые Техники Агентов
+# Claude Mythos
 
-> 10 навыков, расширяющих границы возможностей ИИ-агентов с помощью продвинутого промпт-инжиниринга и агентных паттернов.
+Десять навыков о том, как строить промпты, контекст, проверки и восстановление после ошибок для ИИ-агентов.
 
-## Что такое Claude Mythos?
+*Описания приведены на английском, как в самих файлах.*
 
-Claude Mythos — это коллекция продвинутых техник для создания более мощных ИИ-агентов. Эти навыки основаны на глубоком исследовании поведения агентов, паттернов рассуждений и мета-когнитивных стратегий.
+| Навык | Что делает |
+|---|---|
+| [Adversarial Resilience](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/adversarial-resilience/SKILL.md) | Adversarial Resilience is the practice of hardening AI agents against deliberate attacks — prompt injection, data exfiltration, sandbox escape, and unauthorized capability escalation. |
+| [Agent Instinct System](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/agent-instinct-system/SKILL.md) | The Agent Instinct System implements pre-cognitive reflexes — automatic safety checks and validations that fire before every code change, tool call, or output generation. |
+| [Anthropic Tool Mastery](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/anthropic-tool-mastery/SKILL.md) | Anthropic Tool Mastery is the definitive skill for leveraging Claude's native tool_use capability to its fullest potential. |
+| [Cognitive Scaffolding](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/cognitive-scaffolding/SKILL.md) | Cognitive Scaffolding structures an agent's context window using principles from cognitive science — primacy effects, recency bias, chunking, and attention allocation. |
+| [Context Engineering](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/context-engineering/SKILL.md) | Context Engineering is the discipline of maximizing agent output quality while minimizing token expenditure. |
+| [Multi-Harness Portability](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/multi-harness-portability/SKILL.md) | Multi-Harness Portability is the engineering discipline of writing agent skills, prompts, and configurations that work across every major AI coding harness — Claude Code, Cursor, Codex, Gemini CLI, OpenCode, and beyond. |
+| [Prompt Architecture](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/prompt-architecture/SKILL.md) | Prompt Architecture is the structural engineering of agent instructions. |
+| [Self-Healing Agents](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/self-healing-agents/SKILL.md) | Self-Healing Agents are autonomous systems that detect their own failure modes and self-correct without human intervention. |
+| [Session Archaeology](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/session-archaeology/SKILL.md) | Session Archaeology is the systematic excavation and analysis of past agent sessions to extract reusable patterns, identify recurring failure modes, and derive new skills from operational history. |
+| [Verification Loops](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/verification-loops/SKILL.md) | Verification Loops are systematic evaluation pipelines that validate agent outputs at every stage of execution. |
 
-```mermaid
-graph TD
-    A[Claude Mythos] --> B[Prompt Engineering]
-    A --> C[Agent Orchestration]
-    A --> D[Meta-Cognition]
-    B --> B1[Mythic Prompting]
-    B --> B2[Chain-of-Thought]
-    C --> C1[Multi-Agent]
-    C --> C2[Tool Use Patterns]
-    D --> D1[Reflection Loops]
-    D --> D2[Memory Architecture]
-```
-
-## Обзор Навыков
-
-### Mythic Prompt Engineering
-Продвинутые техники конструирования промптов, выходящие за рамки стандартного промпт-инжиниринга.
-
-**Ключевые концепции:**
-- Многоуровневые структуры инструкций
-- Контекстно-насыщенные системные промпты
-- Динамическая компоновка промптов
-
-### Agent Orchestration
-Координация нескольких ИИ-агентов для выполнения сложных задач.
-
-**Паттерны:**
-- Архитектура «руководитель-исполнитель»
-- Одноранговая коммуникация агентов
-- Декомпозиция и распределение задач
-
-### Context Window Mastery
-Техники оптимального использования контекстного окна.
-
-- Приоритизация информации
-- Прогрессивное расширение контекста
-- Стратегии сжатия контекста
-
-### Reflection Loops
-Саморефлексия и итеративное улучшение выходных данных агента.
-
-- Самокритика и самокоррекция
-- Множественные ревизионные проходы
-- Контроль качества
-
-### Memory Architecture
-Долгосрочная память агентов, выходящая за пределы контекстного окна.
-
-- Эпизодическая память
-- Семантическая память
-- Процедурная память
-
-### Meta-Cognitive Strategies
-Способность агента осознавать собственный процесс рассуждений.
-
-- Квантификация неопределённости
-- Выбор стратегии
-- Самомониторинг
-
-## Практическое Применение
-
-Эти техники используются агентом Buddy™ для декомпозиции сложных задач, выбора подходящих навыков и верификации результатов.
-
-## Связанные Страницы
-
-- 📚 [Каталог навыков](Skills-Catalog-ru) — Все навыки
-- 🎯 [Навыки Google Ads](Google-Ads-Skills-ru) — Управление кампаниями
-- 🏗️ [Архитектура](Architecture-ru) — Проектирование системы
-
----
-
-*Вернуться на [Главную](Home-ru)*
+[Начало работы](Getting-Started-ru) · [Каталог навыков](Skills-Catalog-ru)

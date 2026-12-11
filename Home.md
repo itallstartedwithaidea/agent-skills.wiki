@@ -25,7 +25,7 @@
 | [Google Ads Skills](Google-Ads-Skills) | Deep dive into the 12 flagship Google Ads skills |
 | [Claude Mythos](Claude-Mythos) | 10 advanced agent techniques — original research |
 | [Architecture](Architecture) | System design, Buddy™ Agent, multi-model routing |
-| [API Reference](API-Reference) | Buddy™ Agent API, MCP Server, tool calling schemas |
+| [API Reference](API-Reference) | Connecting agents to live Google Ads data |
 | [Contributing](Contributing) | How to add skills, translate, and submit PRs |
 | [FAQ](FAQ) | Frequently asked questions |
 | [Roadmap](Roadmap) | What's coming next |
@@ -94,46 +94,22 @@ graph TB
 
 ---
 
-## Get Started in 60 Seconds
+## Get Started
 
-### Cursor
+Claude Code:
 
-```bash
-/add-plugin agent-skills
+```
+/plugin marketplace add itallstartedwithaidea/agent-skills
+/plugin install google-ads-skills@googleadsagent-skills
 ```
 
-### Claude Code
-
-```bash
-/plugin install agent-skills
-```
-
-### npm (Universal)
+Cursor, Codex, Gemini CLI and others:
 
 ```bash
 npx skills add itallstartedwithaidea/agent-skills
 ```
 
-### Codex
-
-```bash
-codex plugins install itallstartedwithaidea/agent-skills
-```
-
-### Gemini CLI
-
-```bash
-gemini extensions install agent-skills
-```
-
-### Manual Installation
-
-```bash
-git clone https://github.com/itallstartedwithaidea/agent-skills.git
-cp -r agent-skills/skills ~/.cursor/skills/
-```
-
-> For detailed platform-specific instructions, see [Getting Started](Getting-Started).
+> For other methods, see [Getting Started](Getting-Started).
 
 ---
 
@@ -147,7 +123,7 @@ Key capabilities:
 - **Autonomous Campaign Audits** — Buddy™ analyzes account structure, bidding strategy, keyword quality, and ad copy across your entire Google Ads account.
 - **Real-Time Optimization** — Continuous monitoring and bid adjustments powered by multi-model AI routing.
 - **Natural Language Control** — Talk to your campaigns in plain English. Buddy™ translates intent into Google Ads API actions.
-- **Enterprise-Grade Security** — OAuth 2.0, encrypted credentials, SOC 2 compliant infrastructure on Cloudflare.
+- **Security** — OAuth 2.0 sign-in and encrypted credentials, hosted on Cloudflare.
 
 ---
 

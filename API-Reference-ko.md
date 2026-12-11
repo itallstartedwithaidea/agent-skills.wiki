@@ -2,112 +2,16 @@
 
 ---
 
-# API 참조 — Buddy™ 에이전트 및 MCP 서버
+# API 참조
 
-> Buddy™ Agent, MCP 서버 및 CLI 인터페이스에 대한 전체 API 문서입니다.
+Agent Skills는 지침 파일 모음입니다. 자체 API, 서버, 명령줄 도구가 없으며 공개된 Buddy Agent API도 없습니다.
 
-## MCP 서버 API
+이 페이지의 이전 버전은 존재하지 않는 엔드포인트를 설명했습니다. 에이전트를 실제 데이터에 연결하려면 다음을 사용하세요:
 
-### 스킬 조회
+| | |
+|---|---|
+| [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp) | 모든 MCP 클라이언트용 Google Ads 데이터 조회와 변경 |
+| [google-ads-gemini-extension](https://github.com/itallstartedwithaidea/google-ads-gemini-extension) | Gemini CLI에서 Google Ads 사용 |
+| [claude-googleadsagent](https://github.com/itallstartedwithaidea/claude-googleadsagent) | Claude Code용 Google Ads 플러그인 |
 
-```typescript
-// 모든 사용 가능한 스킬 목록
-GET /skills
-Response: {
-  skills: Skill[];
-  total: number;
-  categories: string[];
-}
-```
-
-### 스킬 실행
-
-```typescript
-// 특정 스킬 실행
-POST /skills/:skillId/execute
-Body: {
-  input: Record<string, unknown>;
-  options?: {
-    model?: string;
-    timeout?: number;
-    verbose?: boolean;
-  }
-}
-Response: {
-  result: unknown;
-  metadata: {
-    skillId: string;
-    duration: number;
-    model: string;
-    tokensUsed: number;
-  }
-}
-```
-
-### Buddy™ Agent API
-
-```typescript
-// Buddy Agent 초기화
-const buddy = new BuddyAgent({
-  apiKey: process.env.API_KEY,
-  model: "claude-sonnet",
-  skills: ["google-ads/*", "claude-mythos/*"],
-});
-
-// 작업 실행
-const result = await buddy.run({
-  task: "내 Google Ads 캠페인 최적화",
-  context: { accountId: "123-456-7890" },
-});
-```
-
-## CLI 명령어
-
-| 명령어 | 설명 |
-|--------|------|
-| `buddy run <skill>` | 스킬 실행 |
-| `buddy list` | 사용 가능한 스킬 표시 |
-| `buddy search <query>` | 스킬 검색 |
-| `buddy audit <account>` | Google Ads 계정 감사 |
-| `buddy config` | 설정 관리 |
-| `buddy mcp:start` | MCP 서버 시작 |
-
-## 설정
-
-```json
-{
-  "buddy": {
-    "defaultModel": "claude-sonnet",
-    "skillsPath": "./skills",
-    "maxConcurrency": 5,
-    "logging": {
-      "level": "info",
-      "output": "stdout"
-    },
-    "models": {
-      "fast": "claude-haiku",
-      "balanced": "claude-sonnet",
-      "powerful": "claude-opus"
-    }
-  }
-}
-```
-
-## 오류 처리
-
-| 오류 코드 | 설명 | 해결 방법 |
-|-----------|------|-----------|
-| `SKILL_NOT_FOUND` | 스킬을 찾을 수 없음 | 이름 확인 |
-| `AUTH_FAILED` | 인증 실패 | API 키 확인 |
-| `RATE_LIMITED` | 속도 제한 초과 | 잠시 대기 |
-| `EXECUTION_TIMEOUT` | 실행 시간 초과 | 타임아웃 증가 |
-
-## 관련 페이지
-
-- 🏗️ [아키텍처](Architecture-ko) — 시스템 설계
-- 📖 [시작하기](Getting-Started-ko) — 설치
-- ❓ [FAQ](FAQ-ko) — 자주 묻는 질문
-
----
-
-*[홈으로 돌아가기](Home-ko)*
+스킬 파일 형식 설명: [docs/skill-format.md](https://github.com/itallstartedwithaidea/agent-skills/blob/main/docs/skill-format.md).

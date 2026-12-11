@@ -2,83 +2,25 @@
 
 ---
 
-# Google Ads 스킬 — AI 기반 캠페인 관리
+# Google Ads 스킬
 
-> AI 에이전트를 활용하여 Google Ads 캠페인을 관리, 최적화, 분석하기 위한 12가지 전문 스킬입니다.
+12개의 Google Ads 스킬입니다. 할 일을 평소 말투로 설명하면 에이전트가 알맞은 스킬을 불러옵니다. 스킬은 지침일 뿐이므로, 실제 계정을 읽거나 변경하려면 [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp) 같은 Google Ads 연결도 필요합니다.
 
-[![Audit Engine](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/audit-engine.png)](Skills-Catalog-ko)
+*설명은 스킬 파일과 같이 영어로 제공됩니다.*
 
-## 개요
+| 스킬 | 하는 일 |
+|---|---|
+| [Ad Copy Generation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/ad-copy-generation/SKILL.md) | The Ad Copy Generation skill produces high-performance responsive search ad (RSA) copy using AI-driven generation pipelines calibrated against millions of ad performance data points. |
+| [Audience Targeting](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/audience-targeting/SKILL.md) | The Audience Targeting skill orchestrates Google Ads' full audience ecosystem to reach the right users at every stage of the conversion funnel. |
+| [Budget Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/budget-optimization/SKILL.md) | The Budget Optimization skill applies AI-driven forecasting and portfolio theory to allocate advertising budgets across campaigns for maximum return. |
+| [Competitor Analysis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/competitor-analysis/SKILL.md) | The Competitor Analysis skill transforms Google Ads auction data into actionable competitive intelligence. |
+| [Conversion Tracking](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/conversion-tracking/SKILL.md) | The Conversion Tracking skill provides end-to-end management of Google Ads conversion measurement infrastructure. |
+| [Google Ads Account Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/google-ads-audit/SKILL.md) | The Google Ads Account Audit skill executes a comprehensive, pattern-driven analysis of any Google Ads account using a proprietary 1,000-pattern knowledge base. |
+| [Keyword Research](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/keyword-research/SKILL.md) | The Keyword Research skill delivers a systematic approach to keyword discovery, expansion, and optimization for Google Ads campaigns. |
+| [Landing Page Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/landing-page-audit/SKILL.md) | The Landing Page Audit skill performs comprehensive evaluations of post-click experiences, combining technical performance analysis with conversion rate optimization (CRO) assessment. |
+| [Performance Max Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/pmax-optimization/SKILL.md) | The Performance Max Optimization skill provides expert-level management of Google's most automated campaign type. |
+| [Quality Score Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/quality-score-optimization/SKILL.md) | The Quality Score Optimization skill provides a systematic framework for diagnosing, tracking, and improving Quality Score across every keyword in a Google Ads account. |
+| [Remarketing Strategy](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/remarketing-strategy/SKILL.md) | The Remarketing Strategy skill designs and implements cross-channel remarketing architectures that re-engage users at every stage of the conversion funnel. |
+| [Shopping Ads](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/shopping-ads/SKILL.md) | The Shopping Ads skill delivers end-to-end management of Google Shopping campaigns and Merchant Center product feeds. |
 
-Google Ads 스킬은 Agent Skills™의 핵심을 구성합니다. 각 스킬은 Google Ads 캠페인 관리의 특정 측면을 자동화하고 최적화하도록 설계되었습니다.
-
-```mermaid
-graph LR
-    A[Google Ads Account] --> B[Audit Engine]
-    B --> C{Analysis}
-    C --> D[Campaign Architect]
-    C --> E[Bid Optimizer]
-    C --> F[Audience Sculptor]
-    D --> G[Optimized Campaign]
-    E --> G
-    F --> G
-```
-
-## 스킬 상세 설명
-
-### Campaign Architect
-비즈니스 목표에 기반하여 완전한 캠페인 구조를 설계하고 구축합니다.
-
-**기능:**
-- 목표 기반 캠페인 구조 생성
-- 광고 그룹 및 키워드 조직
-- 입찰 전략 추천
-- 캠페인별 예산 배분
-
-### Bid Optimizer
-성과 데이터와 목표를 기반으로 한 자동화된 입찰 전략입니다.
-
-**지원 전략:**
-- 타겟 CPA (획득당 비용)
-- 타겟 ROAS (광고 투자 수익률)
-- 전환 극대화
-- 클릭 극대화
-
-### Audience Sculptor
-Google Ads를 위한 고급 오디언스 세분화 및 타겟팅입니다.
-
-**기능:**
-- 맞춤 오디언스 구축
-- 유사 오디언스 생성
-- 리마케팅 목록 관리
-- 인구통계 타겟팅 최적화
-
-### Audit Engine
-우선순위화된 추천이 포함된 전체 계정 감사입니다.
-
-**감사 영역:**
-- 계정 구조 및 조직
-- 키워드 품질 및 관련성
-- 광고 효과
-- 예산 배분 및 효율성
-- 전환 추적 및 기여 분석
-
-## 사용법
-
-```bash
-# 감사 시작
-buddy run audit-engine --account-id=123-456-7890
-
-# 캠페인 최적화
-buddy run bid-optimizer --campaign-id=98765 --target=CPA --value=25
-```
-
-## 관련 페이지
-
-- 📚 [스킬 카탈로그](Skills-Catalog-ko) — 모든 카테고리
-- 🧠 [Claude Mythos](Claude-Mythos-ko) — 고급 기법
-- 🏗️ [아키텍처](Architecture-ko) — 기술 세부 사항
-
----
-
-*[홈으로 돌아가기](Home-ko)*
+[시작하기](Getting-Started-ko) · [스킬 카탈로그](Skills-Catalog-ko)

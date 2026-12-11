@@ -267,7 +267,6 @@ The MCP server exposes three primary tools:
 | `scan_webpage` | Analyze web pages | `url`, `analysis_type` |
 | `search_web` | Web search | `query`, `num_results` |
 
-> For complete API documentation, see [API Reference](API-Reference).
 
 ---
 
@@ -344,4 +343,4 @@ flowchart LR
     style E fill:#F48120,color:#fff
 ```
 
-> For API endpoint details, see [API Reference](API-Reference). For the skill file format, see [Skill Format Specification](#skill-format-specification) above.
+> For the skill file format, see [Skill Format Specification](#skill-format-specification) above.

@@ -2,83 +2,25 @@
 
 ---
 
-# Google Ads Vaardigheden — AI-gestuurde Campagnebeheer
+# Google Ads-skills
 
-> 12 gespecialiseerde vaardigheden voor het beheren, optimaliseren en analyseren van Google Ads-campagnes met AI-agents.
+De 12 Google Ads-skills. Beschrijf de taak in gewone taal en je agent laadt de passende skill. Skills zijn instructies: om een echt account te lezen of te wijzigen heeft je agent ook een Google Ads-koppeling nodig, zoals [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp).
 
-[![Audit Engine](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/audit-engine.png)](Skills-Catalog-nl)
+*De beschrijvingen zijn in het Engels, net als in de bestanden.*
 
-## Overzicht
+| Skill | Wat het doet |
+|---|---|
+| [Ad Copy Generation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/ad-copy-generation/SKILL.md) | The Ad Copy Generation skill produces high-performance responsive search ad (RSA) copy using AI-driven generation pipelines calibrated against millions of ad performance data points. |
+| [Audience Targeting](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/audience-targeting/SKILL.md) | The Audience Targeting skill orchestrates Google Ads' full audience ecosystem to reach the right users at every stage of the conversion funnel. |
+| [Budget Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/budget-optimization/SKILL.md) | The Budget Optimization skill applies AI-driven forecasting and portfolio theory to allocate advertising budgets across campaigns for maximum return. |
+| [Competitor Analysis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/competitor-analysis/SKILL.md) | The Competitor Analysis skill transforms Google Ads auction data into actionable competitive intelligence. |
+| [Conversion Tracking](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/conversion-tracking/SKILL.md) | The Conversion Tracking skill provides end-to-end management of Google Ads conversion measurement infrastructure. |
+| [Google Ads Account Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/google-ads-audit/SKILL.md) | The Google Ads Account Audit skill executes a comprehensive, pattern-driven analysis of any Google Ads account using a proprietary 1,000-pattern knowledge base. |
+| [Keyword Research](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/keyword-research/SKILL.md) | The Keyword Research skill delivers a systematic approach to keyword discovery, expansion, and optimization for Google Ads campaigns. |
+| [Landing Page Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/landing-page-audit/SKILL.md) | The Landing Page Audit skill performs comprehensive evaluations of post-click experiences, combining technical performance analysis with conversion rate optimization (CRO) assessment. |
+| [Performance Max Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/pmax-optimization/SKILL.md) | The Performance Max Optimization skill provides expert-level management of Google's most automated campaign type. |
+| [Quality Score Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/quality-score-optimization/SKILL.md) | The Quality Score Optimization skill provides a systematic framework for diagnosing, tracking, and improving Quality Score across every keyword in a Google Ads account. |
+| [Remarketing Strategy](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/remarketing-strategy/SKILL.md) | The Remarketing Strategy skill designs and implements cross-channel remarketing architectures that re-engage users at every stage of the conversion funnel. |
+| [Shopping Ads](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/shopping-ads/SKILL.md) | The Shopping Ads skill delivers end-to-end management of Google Shopping campaigns and Merchant Center product feeds. |
 
-De Google Ads-vaardigheden vormen de kern van Agent Skills™. Elke vaardigheid is ontworpen om een specifiek aspect van Google Ads-campagnebeheer te automatiseren en te optimaliseren.
-
-```mermaid
-graph LR
-    A[Google Ads Account] --> B[Audit Engine]
-    B --> C{Analyse}
-    C --> D[Campaign Architect]
-    C --> E[Bid Optimizer]
-    C --> F[Audience Sculptor]
-    D --> G[Geoptimaliseerde Campagne]
-    E --> G
-    F --> G
-```
-
-## Vaardigheden in Detail
-
-### Campaign Architect
-Ontwerp en bouw complete campagnestructuren op basis van bedrijfsdoelstellingen.
-
-**Mogelijkheden:**
-- Campagnestructuur genereren op basis van doelstellingen
-- Advertentiegroepen en zoekwoorden organiseren
-- Aanbevelingen voor biedstrategieën
-- Budget-allocatie per campagne
-
-### Bid Optimizer
-Geautomatiseerde biedstrategieën op basis van prestatie-data en doelstellingen.
-
-**Ondersteunde strategieën:**
-- Doel-CPA (kosten per acquisitie)
-- Doel-ROAS (rendement op advertentie-uitgaven)
-- Maximale conversies
-- Maximale klikken
-
-### Audience Sculptor
-Geavanceerde doelgroepsegmentatie en targeting voor Google Ads.
-
-**Functies:**
-- Aangepaste doelgroepen bouwen
-- Vergelijkbare doelgroepen genereren
-- Remarketinglijsten beheren
-- Demografische targeting optimaliseren
-
-### Audit Engine
-Volledige accountaudit met prioriteitsaanbevelingen.
-
-**Auditgebieden:**
-- Accountstructuur en organisatie
-- Zoekwoordkwaliteit en relevantie
-- Advertentie-effectiviteit
-- Budgetverdeling en -efficiëntie
-- Conversietracking en attributie
-
-## Gebruik
-
-```bash
-# Audit starten
-buddy run audit-engine --account-id=123-456-7890
-
-# Campagne optimaliseren
-buddy run bid-optimizer --campaign-id=98765 --target=CPA --value=25
-```
-
-## Gerelateerde Pagina's
-
-- 📚 [Vaardigheden Catalogus](Skills-Catalog-nl) — Alle categorieën
-- 🧠 [Claude Mythos](Claude-Mythos-nl) — Geavanceerde technieken
-- 🏗️ [Architectuur](Architecture-nl) — Technische details
-
----
-
-*Terug naar [Startpagina](Home-nl)*
+[Aan de slag](Getting-Started-nl) · [Skillcatalogus](Skills-Catalog-nl)

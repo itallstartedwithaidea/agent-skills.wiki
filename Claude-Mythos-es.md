@@ -2,98 +2,23 @@
 
 ---
 
-# Claude Mythos — Técnicas Avanzadas para Agentes
+# Claude Mythos
 
-10 habilidades que aprovechan las capacidades más avanzadas de Claude para crear agentes IA sofisticados, confiables y de alto rendimiento.
+Diez habilidades para estructurar prompts, contexto, comprobaciones y recuperación de errores en agentes de IA.
 
-## ¿Qué es Claude Mythos?
+*Las descripciones están en inglés, igual que en los archivos.*
 
-Claude Mythos es una colección de técnicas avanzadas para sacar el máximo provecho de los modelos Claude de Anthropic en un contexto de agentes IA. Estas habilidades transforman interacciones simples en flujos de trabajo complejos y confiables.
+| Habilidad | Qué hace |
+|---|---|
+| [Adversarial Resilience](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/adversarial-resilience/SKILL.md) | Adversarial Resilience is the practice of hardening AI agents against deliberate attacks — prompt injection, data exfiltration, sandbox escape, and unauthorized capability escalation. |
+| [Agent Instinct System](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/agent-instinct-system/SKILL.md) | The Agent Instinct System implements pre-cognitive reflexes — automatic safety checks and validations that fire before every code change, tool call, or output generation. |
+| [Anthropic Tool Mastery](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/anthropic-tool-mastery/SKILL.md) | Anthropic Tool Mastery is the definitive skill for leveraging Claude's native tool_use capability to its fullest potential. |
+| [Cognitive Scaffolding](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/cognitive-scaffolding/SKILL.md) | Cognitive Scaffolding structures an agent's context window using principles from cognitive science — primacy effects, recency bias, chunking, and attention allocation. |
+| [Context Engineering](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/context-engineering/SKILL.md) | Context Engineering is the discipline of maximizing agent output quality while minimizing token expenditure. |
+| [Multi-Harness Portability](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/multi-harness-portability/SKILL.md) | Multi-Harness Portability is the engineering discipline of writing agent skills, prompts, and configurations that work across every major AI coding harness — Claude Code, Cursor, Codex, Gemini CLI, OpenCode, and beyond. |
+| [Prompt Architecture](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/prompt-architecture/SKILL.md) | Prompt Architecture is the structural engineering of agent instructions. |
+| [Self-Healing Agents](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/self-healing-agents/SKILL.md) | Self-Healing Agents are autonomous systems that detect their own failure modes and self-correct without human intervention. |
+| [Session Archaeology](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/session-archaeology/SKILL.md) | Session Archaeology is the systematic excavation and analysis of past agent sessions to extract reusable patterns, identify recurring failure modes, and derive new skills from operational history. |
+| [Verification Loops](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/claude-mythos/verification-loops/SKILL.md) | Verification Loops are systematic evaluation pipelines that validate agent outputs at every stage of execution. |
 
-```mermaid
-graph TD
-    A[Claude Mythos] --> B[Diseño de Prompts]
-    A --> C[Orquestación]
-    A --> D[Fiabilidad]
-    
-    B --> B1[Prompt Architect]
-    B --> B2[Chain of Thought]
-    B --> B3[Output Formatting]
-    
-    C --> C1[Multi-Turn Strategy]
-    C --> C2[Agent Orchestration]
-    C --> C3[Tool Use Patterns]
-    
-    D --> D1[Error Recovery]
-    D --> D2[Context Management]
-    D --> D3[Memory Patterns]
-    D --> D4[Evaluation Framework]
-```
-
-## Habilidades Detalladas
-
-### 1. Prompt Architect
-**Nivel:** Avanzado
-
-Diseño de prompts del sistema avanzados con técnicas como personas estructuradas, instrucciones jerárquicas, « few-shot prompting » y restricciones de salida. Optimiza la coherencia y precisión de las respuestas.
-
-### 2. Chain of Thought
-**Nivel:** Intermedio
-
-Implementa estrategias de razonamiento en cadena para problemas complejos. Incluye razonamiento paso a paso, descomposición de problemas y verificación automática de coherencia.
-
-### 3. Tool Use Patterns
-**Nivel:** Avanzado
-
-Patrones avanzados para el uso de herramientas: selección inteligente, encadenamiento de herramientas, gestión de errores y estrategias de respaldo cuando una herramienta falla.
-
-### 4. Multi-Turn Strategy
-**Nivel:** Avanzado
-
-Estrategias para conversaciones largas y multi-turno: mantenimiento del contexto, resumen progresivo, gestión de memoria conversacional y redirección elegante.
-
-### 5. Context Management
-**Nivel:** Intermedio
-
-Técnicas de gestión de la ventana de contexto: priorización de información, compresión del contexto, estrategias de paginación y uso óptimo de los tokens disponibles.
-
-### 6. Output Formatting
-**Nivel:** Intermedio
-
-Formateo estructurado de salidas: JSON, Markdown, tablas, código con resaltado de sintaxis. Garantiza la conformidad con el esquema solicitado y la validez de los datos producidos.
-
-### 7. Error Recovery
-**Nivel:** Avanzado
-
-Estrategias de recuperación ante errores: detección automática de fallos, reintentos, soluciones alternativas y escalada elegante cuando la recuperación no es posible.
-
-### 8. Agent Orchestration
-**Nivel:** Experto
-
-Orquestación de sistemas multi-agente: distribución de tareas, comunicación entre agentes, agregación de resultados y gestión de dependencias entre agentes.
-
-### 9. Memory Patterns
-**Nivel:** Avanzado
-
-Implementación de memoria persistente: memoria episódica, memoria semántica, estrategias de recuperación e integración con bases de datos vectoriales para recuerdo contextual.
-
-### 10. Evaluation Framework
-**Nivel:** Experto
-
-Marco completo de evaluación de rendimiento: métricas de calidad, pruebas de regresión, benchmarks comparativos y detección de deriva de comportamiento.
-
-## Enrutamiento Multi-Modelo
-
-![Enrutamiento Multi-Modelo](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/images/multi-model-routing.png)
-
-Las habilidades de Claude Mythos se integran con el sistema de enrutamiento multi-modelo de Buddy™, permitiendo seleccionar automáticamente el modelo óptimo para cada tarea.
-
-## Ver También
-
-- [Catálogo de Habilidades](Skills-Catalog-es) — Todas las categorías
-- [Arquitectura](Architecture-es) — Sistema de enrutamiento multi-modelo
-- [Referencia de API](API-Reference-es) — Endpoints de Buddy™ Agent
-
----
-
-*Volver al [Inicio](Home-es) | Impulsado por [googleadsagent.ai™](https://googleadsagent.ai)*
+[Primeros pasos](Getting-Started-es) · [Catálogo de habilidades](Skills-Catalog-es)

@@ -2,83 +2,25 @@
 
 ---
 
-# Навыки Google Ads — Управление Кампаниями с ИИ
+# Навыки Google Ads
 
-> 12 специализированных навыков для управления, оптимизации и анализа рекламных кампаний Google Ads с помощью ИИ-агентов.
+12 навыков Google Ads. Опишите задачу обычными словами, и агент загрузит подходящий навык. Навыки — это инструкции: чтобы читать или менять реальный аккаунт, агенту нужно подключение к Google Ads, например [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp).
 
-[![Audit Engine](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/audit-engine.png)](Skills-Catalog-ru)
+*Описания приведены на английском, как в самих файлах.*
 
-## Обзор
+| Навык | Что делает |
+|---|---|
+| [Ad Copy Generation](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/ad-copy-generation/SKILL.md) | The Ad Copy Generation skill produces high-performance responsive search ad (RSA) copy using AI-driven generation pipelines calibrated against millions of ad performance data points. |
+| [Audience Targeting](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/audience-targeting/SKILL.md) | The Audience Targeting skill orchestrates Google Ads' full audience ecosystem to reach the right users at every stage of the conversion funnel. |
+| [Budget Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/budget-optimization/SKILL.md) | The Budget Optimization skill applies AI-driven forecasting and portfolio theory to allocate advertising budgets across campaigns for maximum return. |
+| [Competitor Analysis](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/competitor-analysis/SKILL.md) | The Competitor Analysis skill transforms Google Ads auction data into actionable competitive intelligence. |
+| [Conversion Tracking](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/conversion-tracking/SKILL.md) | The Conversion Tracking skill provides end-to-end management of Google Ads conversion measurement infrastructure. |
+| [Google Ads Account Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/google-ads-audit/SKILL.md) | The Google Ads Account Audit skill executes a comprehensive, pattern-driven analysis of any Google Ads account using a proprietary 1,000-pattern knowledge base. |
+| [Keyword Research](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/keyword-research/SKILL.md) | The Keyword Research skill delivers a systematic approach to keyword discovery, expansion, and optimization for Google Ads campaigns. |
+| [Landing Page Audit](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/landing-page-audit/SKILL.md) | The Landing Page Audit skill performs comprehensive evaluations of post-click experiences, combining technical performance analysis with conversion rate optimization (CRO) assessment. |
+| [Performance Max Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/pmax-optimization/SKILL.md) | The Performance Max Optimization skill provides expert-level management of Google's most automated campaign type. |
+| [Quality Score Optimization](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/quality-score-optimization/SKILL.md) | The Quality Score Optimization skill provides a systematic framework for diagnosing, tracking, and improving Quality Score across every keyword in a Google Ads account. |
+| [Remarketing Strategy](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/remarketing-strategy/SKILL.md) | The Remarketing Strategy skill designs and implements cross-channel remarketing architectures that re-engage users at every stage of the conversion funnel. |
+| [Shopping Ads](https://github.com/itallstartedwithaidea/agent-skills/blob/main/skills/google-ads/shopping-ads/SKILL.md) | The Shopping Ads skill delivers end-to-end management of Google Shopping campaigns and Merchant Center product feeds. |
 
-Навыки Google Ads составляют основу Agent Skills™. Каждый навык предназначен для автоматизации и оптимизации конкретного аспекта управления кампаниями Google Ads.
-
-```mermaid
-graph LR
-    A[Google Ads Account] --> B[Audit Engine]
-    B --> C{Analysis}
-    C --> D[Campaign Architect]
-    C --> E[Bid Optimizer]
-    C --> F[Audience Sculptor]
-    D --> G[Optimized Campaign]
-    E --> G
-    F --> G
-```
-
-## Подробное Описание Навыков
-
-### Campaign Architect
-Проектирование и построение полных структур кампаний на основе бизнес-целей.
-
-**Возможности:**
-- Генерация структуры кампании на основе целей
-- Организация групп объявлений и ключевых слов
-- Рекомендации по стратегиям ставок
-- Распределение бюджета по кампаниям
-
-### Bid Optimizer
-Автоматизированные стратегии ставок на основе данных о производительности и целей.
-
-**Поддерживаемые стратегии:**
-- Целевая CPA (стоимость привлечения)
-- Целевой ROAS (рентабельность рекламных расходов)
-- Максимум конверсий
-- Максимум кликов
-
-### Audience Sculptor
-Продвинутая сегментация и таргетинг аудитории для Google Ads.
-
-**Функции:**
-- Создание пользовательских аудиторий
-- Генерация похожих аудиторий
-- Управление списками ремаркетинга
-- Оптимизация демографического таргетинга
-
-### Audit Engine
-Полный аудит аккаунта с приоритизированными рекомендациями.
-
-**Области аудита:**
-- Структура и организация аккаунта
-- Качество и релевантность ключевых слов
-- Эффективность объявлений
-- Распределение и эффективность бюджета
-- Отслеживание конверсий и атрибуция
-
-## Использование
-
-```bash
-# Запустить аудит
-buddy run audit-engine --account-id=123-456-7890
-
-# Оптимизировать кампанию
-buddy run bid-optimizer --campaign-id=98765 --target=CPA --value=25
-```
-
-## Связанные Страницы
-
-- 📚 [Каталог навыков](Skills-Catalog-ru) — Все категории
-- 🧠 [Claude Mythos](Claude-Mythos-ru) — Продвинутые техники
-- 🏗️ [Архитектура](Architecture-ru) — Технические детали
-
----
-
-*Вернуться на [Главную](Home-ru)*
+[Начало работы](Getting-Started-ru) · [Каталог навыков](Skills-Catalog-ru)

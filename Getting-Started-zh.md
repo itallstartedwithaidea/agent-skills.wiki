@@ -2,119 +2,61 @@
 
 ---
 
-# 入门指南
+# 快速入门
 
-本指南将帮助您完成Agent Skills™在IDE中的安装、配置和首次使用。
+## 要求
 
-## 前提条件
-
-- **Node.js** 18+ 和 **npm** 9+
-- 兼容AI代理的IDE（Cursor、Windsurf、VS Code + Copilot）
-- 系统已安装Git
-- （可选）Claude API密钥，用于Claude Mythos技能
+能够读取 `SKILL.md` 文件的 AI 代理，例如 Claude Code、Cursor、Codex 或 Gemini CLI。使用 `npx` 方式还需要 Node.js 18 或更高版本。
 
 ## 安装
 
-### 方法一：Git克隆（推荐）
+### Claude Code
+
+将本仓库添加为插件市场，然后安装所需的技能包：
+
+```
+/plugin marketplace add itallstartedwithaidea/agent-skills
+/plugin install google-ads-skills@googleadsagent-skills
+```
+
+`ai-agent-engineering-skills`, `mythos-skills`, `software-dev-skills`, `security-skills`, 或全部安装: `all-skills`.
+
+### Cursor、Codex、Gemini CLI 等
+
+在项目中运行以下命令，它会询问要安装哪些技能以及用于哪些代理：
+
+```bash
+npx skills add itallstartedwithaidea/agent-skills
+```
+
+### 手动安装
+
+将技能文件夹直接复制到代理的技能目录中，只保留一层：
 
 ```bash
 git clone https://github.com/itallstartedwithaidea/agent-skills.git
-cd agent-skills
-npm install
+mkdir -p ~/.claude/skills
+cp -r agent-skills/skills/*/* ~/.claude/skills/
 ```
 
-### 方法二：NPM包
+## 试一试
+
+打开新会话并输入：
+
+> 审核我的 Google Ads 账户，并列出浪费的支出。
+
+## 更新
 
 ```bash
-npm install -g @agent-skills/cli
-agent-skills init my-project
+npx skills update
 ```
 
-### 方法三：MCP服务器
-
-```bash
-npm install -g @agent-skills/mcp-server
-agent-skills-mcp --port 3000
+```
+/plugin marketplace update googleadsagent-skills
 ```
 
-## 配置
+## 如果技能未被使用
 
-在项目根目录创建`.agent-skills.yml`文件：
+确认每个技能都位于 `<技能目录>/<技能名>/SKILL.md`，然后打开新会话。也可以在请求中直接写出技能名称。
 
-```yaml
-version: "1.0"
-skills:
-  - google-ads/*
-  - claude-mythos/*
-agent:
-  model: claude-sonnet-4
-  audit: true
-mcp:
-  enabled: true
-  port: 3000
-```
-
-## 快速开始 {#quick-start}
-
-### 步骤一：激活技能
-
-在Cursor中，将技能添加到`.cursor/skills/`目录：
-
-```bash
-cp -r agent-skills/skills/ .cursor/skills/
-```
-
-### 步骤二：测试技能
-
-打开IDE，向代理提问：
-
-> "创建一个适用于鞋类电商的Google Ads搜索广告系列，采用最佳实践。"
-
-代理将自动加载**Google Ads Campaign Builder**技能，生成优化的广告系列。
-
-### 步骤三：使用MCP服务器
-
-```bash
-npm run mcp:start
-```
-
-服务器通过MCP协议公开技能，允许任何兼容客户端访问。
-
-## 项目结构
-
-```
-agent-skills/
-├── skills/                  # 技能库
-│   ├── google-ads/          # Google Ads技能 (12)
-│   ├── claude-mythos/       # Claude Mythos技能 (10)
-│   ├── ai-engineering/      # AI工程 (10)
-│   └── ...                  # 其他类别
-├── buddy-agent/             # Buddy™编排代理
-├── mcp-server/              # MCP服务器
-├── audit-engine/            # 审计引擎
-└── docs/                    # 文档
-```
-
-## 验证安装
-
-```bash
-# 验证一切正常
-npm test
-
-# 对技能运行审计
-npm run audit
-
-# 以开发模式启动
-npm run dev
-```
-
-## 下一步
-
-- 浏览[技能目录](Skills-Catalog-zh)发现所有技能
-- 探索[Google Ads技能](Google-Ads-Skills-zh)了解广告系列管理
-- 查看[架构](Architecture-zh)了解内部工作原理
-- 阅读[API参考](API-Reference-zh)了解MCP集成
-
----
-
-*返回[首页](Home-zh) | 由[googleadsagent.ai™](https://googleadsagent.ai)提供支持*
+[技能目录](Skills-Catalog-zh) · [Google Ads 技能](Google-Ads-Skills-zh)
