@@ -32,7 +32,7 @@ Agent Skills™ se apoya en proyectos open source excepcionales:
 Agent Skills™ soporta y agradece a los proveedores de modelos IA:
 
 - **[Anthropic](https://anthropic.com)** — Claude Opus, Sonnet, Haiku
-- **[OpenAI](https://openai.com)** — GPT-4o, GPT-4o-mini
+- **[OpenAI](https://openai.com)** — GPT-6.2 Sol, GPT-6 Luna
 - **[Google DeepMind](https://deepmind.google)** — Gemini Pro, Gemini Flash
 
 ## IDEs Asociados

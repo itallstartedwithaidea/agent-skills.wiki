@@ -15,7 +15,7 @@ Agent Skills™ is een open-source bibliotheek van 73+ productieklare AI-agentva
 Ja, Agent Skills™ is volledig open-source onder de MIT-licentie. U bent vrij om het te gebruiken, aan te passen en te distribueren.
 
 ### Welke AI-modellen worden ondersteund?
-Agent Skills™ ondersteunt Claude (Anthropic), GPT-4 (OpenAI) en Gemini (Google). De Model Router selecteert automatisch het optimale model per taak.
+Agent Skills™ ondersteunt Claude (Anthropic), GPT-6 (OpenAI) en Gemini (Google). De Model Router selecteert automatisch het optimale model per taak.
 
 ### Heb ik een Google Ads-account nodig?
 Alleen voor de Google Ads-vaardigheden. Alle overige vaardigheden (Claude Mythos, AI Engineering, enz.) werken onafhankelijk.

@@ -101,8 +101,8 @@ Buddy™ Agent uses **multi-model routing** to assign each skill execution to th
 | Skill Type | Primary Model | Fallback Model | Rationale |
 |------------|--------------|-----------------|-----------|
 | Audit & Analysis | Claude Opus | Gemini Pro | Deep reasoning, long context |
-| Campaign Building | Claude Sonnet | GPT-4o | Structured output, speed |
-| Ad Copy Generation | Claude Sonnet | GPT-4o | Creative fluency |
+| Campaign Building | Claude Sonnet | GPT-6.2 Sol | Structured output, speed |
+| Ad Copy Generation | Claude Sonnet | GPT-6.2 Sol | Creative fluency |
 | Data Processing | Gemini Pro | Claude Sonnet | Large context window |
 | Quick Answers | Claude Haiku | Gemini Flash | Speed, low cost |
 
@@ -120,7 +120,7 @@ flowchart TD
 
     D -->|Structured Data| H[Gemini Pro]
     D -->|Creative Text| I[Claude Sonnet]
-    D -->|Code| J[GPT-4o]
+    D -->|Code| J[GPT-6.2 Sol]
 
     F --> K[Execute with Retry]
     G --> K
@@ -320,7 +320,7 @@ In production at [googleadsagent.ai™](https://googleadsagent.ai), Agent Skills
 | **R2** | Object storage | Conversation logs, audit reports, large artifacts |
 | **D1** | SQLite database | Entity store, performance history, recommendation tracking |
 | **Vectorize** | Vector database | Semantic search over conversation history and account context |
-| **AI Gateway** | Model routing | Unified API for Claude, GPT-4o, and Gemini with logging and rate limiting |
+| **AI Gateway** | Model routing | Unified API for Claude, GPT-6.2 Sol, and Gemini with logging and rate limiting |
 
 ### Request Flow
 

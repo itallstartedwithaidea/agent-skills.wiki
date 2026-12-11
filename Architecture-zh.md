@@ -78,7 +78,7 @@ sequenceDiagram
 ## 元数据
 - **类别：** google-ads | claude-mythos | ai-engineering | ...
 - **级别：** 初级 | 中级 | 高级 | 专家
-- **模型：** claude-sonnet-4, gpt-4o, gemini-pro
+- **模型：** claude-sonnet-5-5, gpt-6.2-sol, gemini-4-carbon
 - **标签：** 关键词1, 关键词2
 
 ## 使用时机
@@ -121,10 +121,10 @@ sequenceDiagram
 
 | 标准 | 选择的模型 |
 |---|---|
-| 复杂任务、长推理 | Claude Opus / GPT-4o |
-| 常规任务、高质量 | Claude Sonnet / GPT-4o-mini |
-| 快速任务、低成本 | Claude Haiku / GPT-3.5 |
-| 多模态任务 | Gemini Pro / GPT-4o |
+| 复杂任务、长推理 | Claude Opus / GPT-6.2 Sol |
+| 常规任务、高质量 | Claude Sonnet / GPT-6 Luna |
+| 快速任务、低成本 | Claude Haiku / GPT-6 Luna |
+| 多模态任务 | Gemini Pro / GPT-6.2 Sol |
 
 ## 审计引擎
 

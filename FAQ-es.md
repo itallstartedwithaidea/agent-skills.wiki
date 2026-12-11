@@ -71,7 +71,7 @@ Buddy™ es el agente orquestador de Agent Skills™. Gestiona el enrutamiento m
 
 Buddy™ soporta varios proveedores:
 - **Anthropic** — Claude Opus, Sonnet, Haiku
-- **OpenAI** — GPT-4o, GPT-4o-mini, GPT-3.5
+- **OpenAI** — GPT-6.2 Sol, GPT-6 Luna
 - **Google** — Gemini Pro, Gemini Flash
 
 ### ¿Cómo funciona el enrutamiento multi-modelo?

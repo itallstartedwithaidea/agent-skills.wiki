@@ -32,7 +32,7 @@ Agent Skills™依托于优秀的开源项目：
 Agent Skills™支持并感谢以下AI模型提供商：
 
 - **[Anthropic](https://anthropic.com)** — Claude Opus、Sonnet、Haiku
-- **[OpenAI](https://openai.com)** — GPT-4o、GPT-4o-mini
+- **[OpenAI](https://openai.com)** — GPT-6.2 Sol、GPT-6 Luna
 - **[Google DeepMind](https://deepmind.google)** — Gemini Pro、Gemini Flash
 
 ## 合作IDE

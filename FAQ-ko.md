@@ -15,7 +15,7 @@ Agent Skills™는 Google Ads 캠페인 관리와 AI 엔지니어링에 최적�
 네, Agent Skills™는 MIT 라이선스 하에 완전한 오픈소스입니다. 자유롭게 사용, 수정, 배포할 수 있습니다.
 
 ### 어떤 AI 모델이 지원되나요?
-Agent Skills™는 Claude (Anthropic), GPT-4 (OpenAI), Gemini (Google)를 지원합니다. 모델 라우터가 작업별로 최적의 모델을 자동 선택합니다.
+Agent Skills™는 Claude (Anthropic), GPT-6 (OpenAI), Gemini (Google)를 지원합니다. 모델 라우터가 작업별로 최적의 모델을 자동 선택합니다.
 
 ### Google Ads 계정이 필요한가요?
 Google Ads 스킬에만 필요합니다. 나머지 모든 스킬(Claude Mythos, AI 엔지니어링 등)은 독립적으로 작동합니다.

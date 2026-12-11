@@ -78,7 +78,7 @@ Chaque compétence est définie dans un fichier `SKILL.md` suivant une structure
 ## Métadonnées
 - **Catégorie :** google-ads | claude-mythos | ai-engineering | ...
 - **Niveau :** Débutant | Intermédiaire | Avancé | Expert
-- **Modèles :** claude-sonnet-4, gpt-4o, gemini-pro
+- **Modèles :** claude-sonnet-5-5, gpt-6.2-sol, gemini-4-carbon
 - **Tags :** mot-clé1, mot-clé2
 
 ## Quand Utiliser
@@ -121,10 +121,10 @@ Le routeur multi-modèle analyse chaque requête et sélectionne le modèle opti
 
 | Critère | Modèle Sélectionné |
 |---|---|
-| Tâches complexes, raisonnement long | Claude Opus / GPT-4o |
-| Tâches courantes, bonne qualité | Claude Sonnet / GPT-4o-mini |
-| Tâches rapides, faible coût | Claude Haiku / GPT-3.5 |
-| Tâches multimodales | Gemini Pro / GPT-4o |
+| Tâches complexes, raisonnement long | Claude Opus / GPT-6.2 Sol |
+| Tâches courantes, bonne qualité | Claude Sonnet / GPT-6 Luna |
+| Tâches rapides, faible coût | Claude Haiku / GPT-6 Luna |
+| Tâches multimodales | Gemini Pro / GPT-6.2 Sol |
 
 ## Moteur d'Audit
 

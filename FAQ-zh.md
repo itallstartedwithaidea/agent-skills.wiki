@@ -71,7 +71,7 @@ Buddy™是Agent Skills™的编排代理。它管理多模型路由、自动技
 
 Buddy™支持多家供应商：
 - **Anthropic** — Claude Opus、Sonnet、Haiku
-- **OpenAI** — GPT-4o、GPT-4o-mini、GPT-3.5
+- **OpenAI** — GPT-6.2 Sol、GPT-6 Luna
 - **Google** — Gemini Pro、Gemini Flash
 
 ### 多模型路由如何工作？

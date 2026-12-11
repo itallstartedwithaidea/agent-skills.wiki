@@ -78,7 +78,7 @@ Cada habilidad se define en un archivo `SKILL.md` siguiendo una estructura estan
 ## Metadatos
 - **Categoría:** google-ads | claude-mythos | ai-engineering | ...
 - **Nivel:** Principiante | Intermedio | Avanzado | Experto
-- **Modelos:** claude-sonnet-4, gpt-4o, gemini-pro
+- **Modelos:** claude-sonnet-5-5, gpt-6.2-sol, gemini-4-carbon
 - **Tags:** palabra-clave1, palabra-clave2
 
 ## Cuándo Usar
@@ -121,10 +121,10 @@ El enrutador multi-modelo analiza cada solicitud y selecciona el modelo óptimo 
 
 | Criterio | Modelo Seleccionado |
 |---|---|
-| Tareas complejas, razonamiento largo | Claude Opus / GPT-4o |
-| Tareas comunes, buena calidad | Claude Sonnet / GPT-4o-mini |
-| Tareas rápidas, bajo costo | Claude Haiku / GPT-3.5 |
-| Tareas multimodales | Gemini Pro / GPT-4o |
+| Tareas complejas, razonamiento largo | Claude Opus / GPT-6.2 Sol |
+| Tareas comunes, buena calidad | Claude Sonnet / GPT-6 Luna |
+| Tareas rápidas, bajo costo | Claude Haiku / GPT-6 Luna |
+| Tareas multimodales | Gemini Pro / GPT-6.2 Sol |
 
 ## Motor de Auditoría
 

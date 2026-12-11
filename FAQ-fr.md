@@ -71,7 +71,7 @@ Buddy™ est l'agent orchestrateur d'Agent Skills™. Il gère le routage multi-
 
 Buddy™ prend en charge plusieurs fournisseurs :
 - **Anthropic** — Claude Opus, Sonnet, Haiku
-- **OpenAI** — GPT-4o, GPT-4o-mini, GPT-3.5
+- **OpenAI** — GPT-6.2 Sol, GPT-6 Luna
 - **Google** — Gemini Pro, Gemini Flash
 
 ### Comment fonctionne le routage multi-modèle ?

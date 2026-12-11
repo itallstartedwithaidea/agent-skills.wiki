@@ -56,7 +56,7 @@ graph TB
         G --> H[Multi-Model Router]
         H --> I[Claude Opus / Sonnet]
         H --> J[Gemini Pro]
-        H --> K[GPT-4o]
+        H --> K[GPT-6.2 Sol]
         I --> L[Tool Executor]
         J --> L
         K --> L
