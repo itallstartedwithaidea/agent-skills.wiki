@@ -13,7 +13,7 @@ The following repositories provided inspiration, patterns, and foundational know
 | [anthropics/courses](https://github.com/anthropics/courses) | Anthropic | 7k+ | Prompt engineering patterns, Claude best practices, tool calling architecture | MIT |
 | [anthropics/anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook) | Anthropic | 12k+ | Agent design patterns, multi-model orchestration, structured output techniques | MIT |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | MCP Team | 15k+ | MCP server architecture, tool schema design, transport protocols | MIT |
-| [cloudflare/agents-sdk](https://github.com/cloudflare/agents-sdk) | Cloudflare | 3k+ | Agent lifecycle management, Durable Objects patterns, edge compute architecture | Apache 2.0 |
+| [cloudflare/agents](https://github.com/cloudflare/agents) | Cloudflare | 3k+ | Agent lifecycle management, Durable Objects patterns, edge compute architecture | Apache 2.0 |
 | [google/generative-ai-docs](https://github.com/google/generative-ai-docs) | Google | 5k+ | Gemini integration patterns, multimodal reasoning, function calling schemas | Apache 2.0 |
 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | LangChain | 95k+ | Chain-of-thought patterns, RAG pipeline architecture, memory management | MIT |
 | [microsoft/autogen](https://github.com/microsoft/autogen) | Microsoft | 35k+ | Multi-agent orchestration, conversation patterns, agent evaluation frameworks | CC-BY-4.0 |

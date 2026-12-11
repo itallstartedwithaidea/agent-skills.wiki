@@ -88,9 +88,8 @@ Le routeur analyse la complexité de chaque requête et sélectionne automatique
 
 ### Le serveur MCP ne démarre pas
 
-1. Vérifiez que le port 3000 est disponible
-2. Vérifiez Node.js 18+ : `node --version`
-3. Réinstallez les dépendances : `rm -rf node_modules && npm install`
+1. Vérifiez Node.js 18+ : `node --version`
+2. Réinstallez les dépendances : `rm -rf node_modules && npm install`
 
 ## Voir Aussi
 

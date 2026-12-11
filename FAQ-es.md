@@ -88,9 +88,8 @@ El enrutador analiza la complejidad de cada solicitud y selecciona automáticame
 
 ### El servidor MCP no arranca
 
-1. Verifica que el puerto 3000 esté disponible
-2. Verifica Node.js 18+: `node --version`
-3. Reinstala las dependencias: `rm -rf node_modules && npm install`
+1. Verifica Node.js 18+: `node --version`
+2. Reinstala las dependencias: `rm -rf node_modules && npm install`
 
 ## Ver También
 

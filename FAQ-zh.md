@@ -88,9 +88,8 @@ Buddy™支持多家供应商：
 
 ### MCP服务器无法启动
 
-1. 检查端口3000是否可用
-2. 确认Node.js 18+：`node --version`
-3. 重新安装依赖：`rm -rf node_modules && npm install`
+1. 确认Node.js 18+：`node --version`
+2. 重新安装依赖：`rm -rf node_modules && npm install`
 
 ## 另请参阅
 
