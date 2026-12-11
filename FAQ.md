@@ -8,7 +8,7 @@ Find answers to the most common questions about Agent Skills™, the [googleadsa
 
 ### What is Agent Skills™?
 
-Agent Skills™ is an open-source library of 73+ structured instruction files (called skills) that transform AI coding agents into domain experts. Each skill is a `SKILL.md` file containing trigger conditions, step-by-step instructions, tool requirements, and platform compatibility metadata. When an AI agent encounters a task matching a skill's triggers, it loads the skill and follows its instructions to produce expert-quality output.
+Agent Skills™ is an open-source library of 87+ structured instruction files (called skills) that transform AI coding agents into domain experts. Each skill is a `SKILL.md` file containing trigger conditions, step-by-step instructions, tool requirements, and platform compatibility metadata. When an AI agent encounters a task matching a skill's triggers, it loads the skill and follows its instructions to produce expert-quality output.
 
 ### How is Agent Skills™ different from other prompt libraries?
 
@@ -18,7 +18,7 @@ Agent Skills™ is not a prompt library. Key differences:
 - **Agent-native** — Skills are designed for autonomous agents, not human copy-paste. Agents discover and activate them automatically.
 - **Production-proven** — Every skill is tested in production at [googleadsagent.ai™](https://googleadsagent.ai), not just in demos.
 - **Multi-platform** — Skills work across Claude Code, Cursor, Codex, and Gemini CLI with zero modification.
-- **Categorized and curated** — 73+ skills organized into 10 categories with consistent quality standards.
+- **Categorized and curated** — 87+ skills organized into 10 categories with consistent quality standards.
 
 ### Is Agent Skills™ free?
 
@@ -163,13 +163,13 @@ Agent Skills™ supports 7 languages:
 
 | Language | Code | Status |
 |----------|------|--------|
-| English | en | Complete — all 73+ skills |
-| French | fr | Complete — all 73+ skills |
-| Spanish | es | Complete — all 73+ skills |
-| Chinese | zh | Complete — all 73+ skills |
-| Dutch | nl | Complete — all 73+ skills |
-| Russian | ru | Complete — all 73+ skills |
-| Korean | ko | Complete — all 73+ skills |
+| English | en | Complete — all 87+ skills |
+| French | fr | Complete — all 87+ skills |
+| Spanish | es | Complete — all 87+ skills |
+| Chinese | zh | Complete — all 87+ skills |
+| Dutch | nl | Complete — all 87+ skills |
+| Russian | ru | Complete — all 87+ skills |
+| Korean | ko | Complete — all 87+ skills |
 
 ### How do I add a new language?
 

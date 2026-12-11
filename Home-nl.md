@@ -4,7 +4,7 @@
 
 # Agent Skills™ — De Definitieve AI Agent Vaardigheden Bibliotheek voor Google Ads
 
-> **73+ productieklare AI-agentvaardigheden** voor Google Ads, campagneoptimalisatie, Claude Mythos-technieken en nog veel meer — samengesteld door [googleadsagent.ai™](https://googleadsagent.ai)
+> **87+ productieklare AI-agentvaardigheden** voor Google Ads, campagneoptimalisatie, Claude Mythos-technieken en nog veel meer — samengesteld door [googleadsagent.ai™](https://googleadsagent.ai)
 
 [![Buddy™ Agent](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/buddy-agent.png)](Architecture)
 
@@ -16,7 +16,7 @@
 
 | Kenmerk | Beschrijving |
 |---------|-------------|
-| **73+ Vaardigheden** | In 10 categorieën, van Google Ads tot beveiliging |
+| **87+ Vaardigheden** | In 10 categorieën, van Google Ads tot beveiliging |
 | **Productiekwaliteit** | Elke vaardigheid is getest en gedocumenteerd |
 | **Agentisch Ontwerp** | Ontworpen voor autonome AI-agenten |
 | **MCP Server** | Model Context Protocol integratie |
@@ -61,7 +61,7 @@ npm run mcp:start
 
 | Categorie | Aantal | Beschrijving |
 |-----------|--------|-------------|
-| 🎯 Google Ads | 12 | Campagnebeheer, biedingen, doelgroepen |
+| 🎯 Google Ads | 26 | Campagnebeheer, biedingen, doelgroepen |
 | 🧠 Claude Mythos | 10 | Geavanceerde agent-technieken |
 | 🤖 AI Engineering | 10 | Agent-ontwerp, RAG, evaluatie |
 | 💻 Software Dev | 8 | TDD, code-review, architectuur |
@@ -81,7 +81,7 @@ Agent Skills™ ondersteunt intelligente model-routering, waarbij taken automati
 ## Volgende Stappen
 
 - 📖 [Aan de Slag](Getting-Started-nl) — Installatie en eerste configuratie
-- 📚 [Vaardigheden Catalogus](Skills-Catalog-nl) — Blader door alle 73+ vaardigheden
+- 📚 [Vaardigheden Catalogus](Skills-Catalog-nl) — Blader door alle 87+ vaardigheden
 - 🏗️ [Architectuur](Architecture-nl) — Technische diepgang
 - 🤝 [Bijdragen](Contributing-nl) — Word onderdeel van de gemeenschap
 

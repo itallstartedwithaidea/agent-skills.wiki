@@ -8,7 +8,7 @@
 
 **Skills Library**
 * [Full Catalog](Skills-Catalog)
-* [Google Ads (12)](Google-Ads-Skills)
+* [Google Ads (26)](Google-Ads-Skills)
 * [Claude Mythos (10)](Claude-Mythos)
 * [AI Engineering (10)](Skills-Catalog#ai-agent-engineering)
 * [Software Dev (8)](Skills-Catalog#software-development)

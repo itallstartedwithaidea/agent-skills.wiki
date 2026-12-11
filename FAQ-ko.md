@@ -9,7 +9,7 @@
 ## 일반 질문
 
 ### Agent Skills™란 무엇인가요?
-Agent Skills™는 Google Ads 캠페인 관리와 AI 엔지니어링에 최적화된 73개 이상의 프로덕션 준비 AI 에이전트 스킬을 포함한 오픈소스 라이브러리입니다.
+Agent Skills™는 Google Ads 캠페인 관리와 AI 엔지니어링에 최적화된 87개 이상의 프로덕션 준비 AI 에이전트 스킬을 포함한 오픈소스 라이브러리입니다.
 
 ### Agent Skills™는 무료인가요?
 네, Agent Skills™는 MIT 라이선스 하에 완전한 오픈소스입니다. 자유롭게 사용, 수정, 배포할 수 있습니다.

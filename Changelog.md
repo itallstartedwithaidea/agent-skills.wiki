@@ -4,6 +4,21 @@ All notable changes to Agent Skills™ are documented in this file. This project
 
 ---
 
+## v1.2.0 (2026-12-11)
+
+### Added
+
+- **14 Google Ads skills** — GAQL analysis, safe changes, PPC math, MCP connection, search terms and negatives, bidding strategy, performance diagnosis, Demand Gen, placement review, experiments, offline and enhanced conversions, account structure, ad assets, and Google Ads Scripts. The fields in every query were checked against Google Ads API v26, and the Python samples were run.
+
+### Changed
+
+- **Skill descriptions** — All 12 existing Google Ads skills now say when to use them, so an agent picks the right one.
+- **Performance Max skill** — New queries for settings, channels, asset groups, assets and search terms. Removed the Best/Good/Low asset ratings, which Google dropped from the API, and the advice that negative keywords need a Google rep.
+- **Dated advice** — Removed similar audiences, First Input Delay, and volume minimums for data-driven attribution. Noted where Smart Bidding ignores bid adjustments.
+- **Unsupported numbers** — Removed or relabelled uplift and savings figures that had no source.
+
+---
+
 ## v1.0.0 (2026-04-10)
 
 The initial public release of Agent Skills™ — the open-source skills library powering [googleadsagent.ai™](https://googleadsagent.ai).

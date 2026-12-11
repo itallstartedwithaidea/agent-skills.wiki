@@ -9,7 +9,7 @@
 ## Algemeen
 
 ### Wat is Agent Skills™?
-Agent Skills™ is een open-source bibliotheek van 73+ productieklare AI-agentvaardigheden, geoptimaliseerd voor Google Ads-campagnebeheer en AI-engineering.
+Agent Skills™ is een open-source bibliotheek van 87+ productieklare AI-agentvaardigheden, geoptimaliseerd voor Google Ads-campagnebeheer en AI-engineering.
 
 ### Is Agent Skills™ gratis?
 Ja, Agent Skills™ is volledig open-source onder de MIT-licentie. U bent vrij om het te gebruiken, aan te passen en te distribueren.

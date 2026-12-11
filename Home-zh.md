@@ -4,10 +4,10 @@
 
 # Agent Skills™ — 权威AI代理技能库
 
-> **73+即用型技能**，涵盖Google Ads、AI工程、软件开发、基础设施等领域——专为Cursor、Windsurf、Copilot及所有兼容AI代理的IDE设计。
+> **87+即用型技能**，涵盖Google Ads、AI工程、软件开发、基础设施等领域——专为Cursor、Windsurf、Copilot及所有兼容AI代理的IDE设计。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Skills: 73+](https://img.shields.io/badge/Skills-73%2B-blue.svg)](#)
+[![Skills: 87+](https://img.shields.io/badge/Skills-87%2B-blue.svg)](#)
 [![Agent: Buddy™](https://img.shields.io/badge/Agent-Buddy™-green.svg)](#)
 
 ![Buddy Agent架构](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/images/buddy-agent-architecture.png)
@@ -18,7 +18,7 @@ AI代理功能强大——但缺乏结构化技能时，它们只能猜测而非
 
 | 特性 | 描述 |
 |---|---|
-| **73+技能** | 从Google Ads广告系列到Kubernetes基础设施 |
+| **87+技能** | 从Google Ads广告系列到Kubernetes基础设施 |
 | **10个类别** | Google Ads、Claude Mythos、AI工程、软件开发、Web前端、基础设施、科学研究、生产力、安全、媒体 |
 | **Buddy™代理** | 具备多模型路由和审计引擎的编排代理 |
 | **MCP服务器** | 对完整技能库的编程访问 |
@@ -46,7 +46,7 @@ npm run mcp:start
 
 ```mermaid
 graph TD
-    A[Agent Skills™] --> B[Google Ads - 12]
+    A[Agent Skills™] --> B[Google Ads - 26]
     A --> C[Claude Mythos - 10]
     A --> D[AI Engineering - 10]
     A --> E[Software Dev - 8]
@@ -72,8 +72,8 @@ graph TD
 ## 快速链接
 
 - [入门指南](Getting-Started-zh) — 安装与配置
-- [技能目录](Skills-Catalog-zh) — 浏览73+技能
-- [Google Ads技能](Google-Ads-Skills-zh) — 12项专业技能
+- [技能目录](Skills-Catalog-zh) — 浏览87+技能
+- [Google Ads技能](Google-Ads-Skills-zh) — 26项专业技能
 - [架构](Architecture-zh) — 内部工作原理
 - [API参考](API-Reference-zh) — MCP服务器文档
 - [贡献指南](Contributing-zh) — 加入社区

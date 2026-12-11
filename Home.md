@@ -2,7 +2,7 @@
 
 **English** | [Français](Home-fr) | [Español](Home-es) | [中文](Home-zh) | [Nederlands](Home-nl) | [Русский](Home-ru) | [한국어](Home-ko)
 
-**Agent Skills™** is the premier open-source skills library powering [googleadsagent.ai™](https://googleadsagent.ai), the AI-powered Google Ads management platform trusted by advertisers worldwide. With **73+ production-ready skills** spanning **10 categories** and **7 languages**, Agent Skills™ transforms any compatible AI coding agent — including Claude Code, Cursor, Codex, and Gemini CLI — into a domain expert capable of managing Google Ads campaigns, engineering AI agents, conducting scientific research, and much more.
+**Agent Skills™** is the premier open-source skills library powering [googleadsagent.ai™](https://googleadsagent.ai), the AI-powered Google Ads management platform trusted by advertisers worldwide. With **87+ production-ready skills** spanning **10 categories** and **7 languages**, Agent Skills™ transforms any compatible AI coding agent — including Claude Code, Cursor, Codex, and Gemini CLI — into a domain expert capable of managing Google Ads campaigns, engineering AI agents, conducting scientific research, and much more.
 
 ![Buddy™ Agent — the intelligent orchestrator powering googleadsagent.ai™](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/buddy-agent.png)
 
@@ -10,7 +10,7 @@
 
 ## Why Agent Skills™?
 
-- **Comprehensive** — 73+ meticulously crafted skills across 10 categories, from Google Ads campaign optimization to advanced cognitive architectures. Every skill ships with structured instructions, use-case triggers, platform compatibility metadata, and real-world examples.
+- **Comprehensive** — 87+ meticulously crafted skills across 10 categories, from Google Ads campaign optimization to advanced cognitive architectures. Every skill ships with structured instructions, use-case triggers, platform compatibility metadata, and real-world examples.
 - **Production-Proven** — These are not theoretical exercises. Agent Skills™ powers the live [googleadsagent.ai™](https://googleadsagent.ai) platform, where the Buddy™ Agent orchestrates Google Ads management for real advertisers with real budgets every single day.
 - **Universal** — Agent Skills™ works across every major AI agent platform. Whether you use Claude Code, Cursor, OpenAI Codex, or Gemini CLI, skills are automatically discovered and activated with zero configuration.
 
@@ -21,8 +21,8 @@
 | Page | Description |
 |------|-------------|
 | [Getting Started](Getting-Started) | Installation, setup, and your first skill in 60 seconds |
-| [Skills Catalog](Skills-Catalog) | Complete catalog of all 73+ skills across 10 categories |
-| [Google Ads Skills](Google-Ads-Skills) | Deep dive into the 12 flagship Google Ads skills |
+| [Skills Catalog](Skills-Catalog) | Complete catalog of all 87+ skills across 10 categories |
+| [Google Ads Skills](Google-Ads-Skills) | Deep dive into the 26 Google Ads skills |
 | [Claude Mythos](Claude-Mythos) | 10 advanced agent techniques — original research |
 | [Architecture](Architecture) | System design, Buddy™ Agent, multi-model routing |
 | [API Reference](API-Reference) | Connecting agents to live Google Ads data |
@@ -48,7 +48,7 @@ graph TB
 
     subgraph "Agent Skills™ Core"
         D --> E[SKILL.md Parser]
-        E --> F[Skill Registry — 73+ Skills]
+        E --> F[Skill Registry — 87+ Skills]
         F --> G[Category Router]
     end
 
@@ -81,7 +81,7 @@ graph TB
 
 | Category | Skills | Description | Wiki Page |
 |----------|--------|-------------|-----------|
-| Google Ads | 12 | Campaign management, audit, optimization, reporting | [Google Ads Skills](Google-Ads-Skills) |
+| Google Ads | 26 | Campaign management, audit, optimization, reporting | [Google Ads Skills](Google-Ads-Skills) |
 | AI Agent Engineering | 10 | Agent design, tool calling, orchestration, memory | [AI Engineering](Skills-Catalog#ai-agent-engineering) |
 | Claude Mythos | 10 | Advanced cognitive techniques — original research | [Claude Mythos](Claude-Mythos) |
 | Software Development | 8 | Code review, testing, refactoring, debugging | [Software Dev](Skills-Catalog#software-development) |

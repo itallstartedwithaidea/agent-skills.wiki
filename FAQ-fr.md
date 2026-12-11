@@ -10,7 +10,7 @@ Réponses aux questions les plus courantes sur Agent Skills™.
 
 ### Qu'est-ce qu'Agent Skills™ ?
 
-Agent Skills™ est une bibliothèque open source de plus de 73 compétences structurées conçues pour les agents IA dans les IDE modernes. Chaque compétence est un fichier `SKILL.md` qui enseigne à votre agent comment accomplir une tâche spécifique avec une expertise de niveau professionnel.
+Agent Skills™ est une bibliothèque open source de plus de 87 compétences structurées conçues pour les agents IA dans les IDE modernes. Chaque compétence est un fichier `SKILL.md` qui enseigne à votre agent comment accomplir une tâche spécifique avec une expertise de niveau professionnel.
 
 ### Quels IDE sont compatibles ?
 

@@ -13,7 +13,7 @@ Agent Skills™ is built on a layered architecture that separates **skill conten
 ```mermaid
 graph TB
     subgraph "Layer 1: Skill Content"
-        A[SKILL.md Files<br>73+ Skills] --> B[Skill Registry]
+        A[SKILL.md Files<br>87+ Skills] --> B[Skill Registry]
         B --> C[Category Index]
         C --> D[Platform Metadata]
     end

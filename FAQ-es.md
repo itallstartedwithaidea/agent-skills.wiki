@@ -10,7 +10,7 @@ Respuestas a las preguntas más comunes sobre Agent Skills™.
 
 ### ¿Qué es Agent Skills™?
 
-Agent Skills™ es una biblioteca de código abierto con más de 73 habilidades estructuradas diseñadas para agentes IA en IDEs modernos. Cada habilidad es un archivo `SKILL.md` que enseña a tu agente cómo realizar una tarea específica con experiencia de nivel profesional.
+Agent Skills™ es una biblioteca de código abierto con más de 87 habilidades estructuradas diseñadas para agentes IA en IDEs modernos. Cada habilidad es un archivo `SKILL.md` que enseña a tu agente cómo realizar una tarea específica con experiencia de nivel profesional.
 
 ### ¿Qué IDEs son compatibles?
 

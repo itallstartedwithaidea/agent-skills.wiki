@@ -4,10 +4,10 @@
 
 # Agent Skills™ — La Bibliothèque de Compétences IA de Référence pour Google Ads
 
-> **73+ compétences prêtes à l'emploi** couvrant Google Ads, l'ingénierie IA, le développement logiciel, l'infrastructure, et bien plus encore — conçues pour Cursor, Windsurf, Copilot et tout IDE compatible avec les agents IA.
+> **87+ compétences prêtes à l'emploi** couvrant Google Ads, l'ingénierie IA, le développement logiciel, l'infrastructure, et bien plus encore — conçues pour Cursor, Windsurf, Copilot et tout IDE compatible avec les agents IA.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Skills: 73+](https://img.shields.io/badge/Skills-73%2B-blue.svg)](#)
+[![Skills: 87+](https://img.shields.io/badge/Skills-87%2B-blue.svg)](#)
 [![Agent: Buddy™](https://img.shields.io/badge/Agent-Buddy™-green.svg)](#)
 
 ![Architecture de Buddy Agent](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/images/buddy-agent-architecture.png)
@@ -18,7 +18,7 @@ Les agents IA sont puissants — mais sans compétences structurées, ils devine
 
 | Fonctionnalité | Description |
 |---|---|
-| **73+ Compétences** | Des campagnes Google Ads à l'infrastructure Kubernetes |
+| **87+ Compétences** | Des campagnes Google Ads à l'infrastructure Kubernetes |
 | **10 Catégories** | Google Ads, Claude Mythos, Ingénierie IA, Développement, Web, Infra, Science, Productivité, Sécurité, Médias |
 | **Agent Buddy™** | Agent orchestrateur avec routage multi-modèle et moteur d'audit |
 | **Serveur MCP** | Accès programmatique à la bibliothèque complète de compétences |
@@ -46,7 +46,7 @@ npm run mcp:start
 
 ```mermaid
 graph TD
-    A[Agent Skills™] --> B[Google Ads - 12]
+    A[Agent Skills™] --> B[Google Ads - 26]
     A --> C[Claude Mythos - 10]
     A --> D[AI Engineering - 10]
     A --> E[Software Dev - 8]
@@ -72,8 +72,8 @@ graph TD
 ## Liens Rapides
 
 - [Premiers Pas](Getting-Started-fr) — Installation et configuration
-- [Catalogue des Compétences](Skills-Catalog-fr) — Parcourir les 73+ compétences
-- [Compétences Google Ads](Google-Ads-Skills-fr) — 12 compétences spécialisées
+- [Catalogue des Compétences](Skills-Catalog-fr) — Parcourir les 87+ compétences
+- [Compétences Google Ads](Google-Ads-Skills-fr) — 26 compétences spécialisées
 - [Architecture](Architecture-fr) — Fonctionnement interne
 - [Référence API](API-Reference-fr) — Documentation du serveur MCP
 - [Contribuer](Contributing-fr) — Rejoignez la communauté

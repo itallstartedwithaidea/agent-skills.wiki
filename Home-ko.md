@@ -4,7 +4,7 @@
 
 # Agent Skills™ — 최고 권위의 AI 에이전트 스킬 라이브러리
 
-> **73개 이상의 프로덕션 준비 AI 에이전트 스킬** — Google Ads, 캠페인 최적화, Claude Mythos 기법 등 — [googleadsagent.ai™](https://googleadsagent.ai) 제공
+> **87개 이상의 프로덕션 준비 AI 에이전트 스킬** — Google Ads, 캠페인 최적화, Claude Mythos 기법 등 — [googleadsagent.ai™](https://googleadsagent.ai) 제공
 
 [![Buddy™ Agent](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/buddy-agent.png)](Architecture)
 
@@ -16,7 +16,7 @@
 
 | 특징 | 설명 |
 |------|------|
-| **73개 이상의 스킬** | Google Ads부터 보안까지 10개 카테고리 |
+| **87개 이상의 스킬** | Google Ads부터 보안까지 10개 카테고리 |
 | **프로덕션 품질** | 모든 스킬이 테스트 및 문서화됨 |
 | **에이전틱 설계** | 자율 AI 에이전트를 위해 설계 |
 | **MCP 서버** | Model Context Protocol 통합 |
@@ -61,7 +61,7 @@ npm run mcp:start
 
 | 카테고리 | 수량 | 설명 |
 |----------|------|------|
-| 🎯 Google Ads | 12 | 캠페인 관리, 입찰, 오디언스 |
+| 🎯 Google Ads | 26 | 캠페인 관리, 입찰, 오디언스 |
 | 🧠 Claude Mythos | 10 | 고급 에이전트 기법 |
 | 🤖 AI 엔지니어링 | 10 | 에이전트 설계, RAG, 평가 |
 | 💻 소프트웨어 개발 | 8 | TDD, 코드 리뷰, 아키텍처 |
@@ -81,7 +81,7 @@ Agent Skills™는 복잡도, 비용, 속도를 기반으로 작업을 가장 �
 ## 다음 단계
 
 - 📖 [시작하기](Getting-Started-ko) — 설치 및 초기 설정
-- 📚 [스킬 카탈로그](Skills-Catalog-ko) — 73개 이상의 스킬 탐색
+- 📚 [스킬 카탈로그](Skills-Catalog-ko) — 87개 이상의 스킬 탐색
 - 🏗️ [아키텍처](Architecture-ko) — 기술 심층 분석
 - 🤝 [기여하기](Contributing-ko) — 커뮤니티에 참여하세요
 
