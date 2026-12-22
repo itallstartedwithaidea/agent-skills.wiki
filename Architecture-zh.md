@@ -78,7 +78,7 @@ sequenceDiagram
 ## 元数据
 - **类别：** google-ads | claude-mythos | ai-engineering | ...
 - **级别：** 初级 | 中级 | 高级 | 专家
-- **模型：** claude-sonnet-5-5, gpt-6.2-sol, gemini-4-carbon
+- **模型：** claude-sonnet-5-6, gpt-6.2-sol, gemini-4-carbon
 - **标签：** 关键词1, 关键词2
 
 ## 使用时机

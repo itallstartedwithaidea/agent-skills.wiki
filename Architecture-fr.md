@@ -78,7 +78,7 @@ Chaque compétence est définie dans un fichier `SKILL.md` suivant une structure
 ## Métadonnées
 - **Catégorie :** google-ads | claude-mythos | ai-engineering | ...
 - **Niveau :** Débutant | Intermédiaire | Avancé | Expert
-- **Modèles :** claude-sonnet-5-5, gpt-6.2-sol, gemini-4-carbon
+- **Modèles :** claude-sonnet-5-6, gpt-6.2-sol, gemini-4-carbon
 - **Tags :** mot-clé1, mot-clé2
 
 ## Quand Utiliser

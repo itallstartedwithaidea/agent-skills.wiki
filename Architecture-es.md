@@ -78,7 +78,7 @@ Cada habilidad se define en un archivo `SKILL.md` siguiendo una estructura estan
 ## Metadatos
 - **Categoría:** google-ads | claude-mythos | ai-engineering | ...
 - **Nivel:** Principiante | Intermedio | Avanzado | Experto
-- **Modelos:** claude-sonnet-5-5, gpt-6.2-sol, gemini-4-carbon
+- **Modelos:** claude-sonnet-5-6, gpt-6.2-sol, gemini-4-carbon
 - **Tags:** palabra-clave1, palabra-clave2
 
 ## Cuándo Usar
