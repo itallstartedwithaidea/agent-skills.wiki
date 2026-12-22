@@ -21,7 +21,7 @@ All notable changes to Agent Skills™ are documented in this file. This project
 
 ## v1.0.0 (2026-04-10)
 
-The initial public release of Agent Skills™ — the open-source skills library powering [googleadsagent.ai™](https://googleadsagent.ai).
+The initial public release of Agent Skills™ — the open-source skills library powering [googleadsagent.ai™](https://ahmeego.com).
 
 ### Added
 
@@ -64,7 +64,7 @@ The initial public release of Agent Skills™ — the open-source skills library
 
 ### Notes
 
-This is the initial release. Agent Skills™ has been battle-tested in production at [googleadsagent.ai™](https://googleadsagent.ai) since January 2026. The open-source release makes these skills available to the entire AI agent community.
+This is the initial release. Agent Skills™ has been battle-tested in production at [googleadsagent.ai™](https://ahmeego.com) since January 2026. The open-source release makes these skills available to the entire AI agent community.
 
 Special thanks to all contributors and the open-source projects that inspired this work. See [Credits](Credits) for full attribution.
 

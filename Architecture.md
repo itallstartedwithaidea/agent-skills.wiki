@@ -1,6 +1,6 @@
 # Architecture — How Agent Skills™ Works
 
-This page provides a comprehensive technical overview of the Agent Skills™ architecture — from the skill file format to the Buddy™ Agent orchestrator, multi-model routing, agent lifecycle, and the Cloudflare infrastructure that powers [googleadsagent.ai™](https://googleadsagent.ai) in production.
+This page provides a comprehensive technical overview of the Agent Skills™ architecture — from the skill file format to the Buddy™ Agent orchestrator, multi-model routing, agent lifecycle, and the Cloudflare infrastructure that powers [googleadsagent.ai™](https://ahmeego.com) in production.
 
 ---
 
@@ -55,7 +55,7 @@ graph TB
 
 ## Buddy™ Agent
 
-The **Buddy™ Agent** is the intelligent orchestrator at the heart of [googleadsagent.ai™](https://googleadsagent.ai). It sits between the user and the skill library, translating natural language intent into structured skill execution.
+The **Buddy™ Agent** is the intelligent orchestrator at the heart of [googleadsagent.ai™](https://ahmeego.com). It sits between the user and the skill library, translating natural language intent into structured skill execution.
 
 ### Core Responsibilities
 
@@ -310,7 +310,7 @@ flowchart LR
 
 ## Cloudflare Infrastructure
 
-In production at [googleadsagent.ai™](https://googleadsagent.ai), Agent Skills™ runs on Cloudflare's global edge network:
+In production at [googleadsagent.ai™](https://ahmeego.com), Agent Skills™ runs on Cloudflare's global edge network:
 
 | Service | Purpose | Details |
 |---------|---------|---------|

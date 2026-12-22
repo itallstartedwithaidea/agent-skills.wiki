@@ -99,4 +99,4 @@ Buddy™支持多家供应商：
 
 ---
 
-*返回[首页](Home-zh) | 由[googleadsagent.ai™](https://googleadsagent.ai)提供支持*
+*返回[首页](Home-zh) | 由[googleadsagent.ai™](https://ahmeego.com)提供支持*

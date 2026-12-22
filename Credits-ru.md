@@ -11,7 +11,7 @@
 | Участник | Роль |
 |----------|------|
 | [itallstartedwithaidea](https://github.com/itallstartedwithaidea) | Создатель и ведущий разработчик |
-| [googleadsagent.ai](https://googleadsagent.ai) | Спонсирующая организация |
+| [ahmeego.com](https://ahmeego.com) | Спонсирующая организация |
 
 ## Создано С Помощью
 

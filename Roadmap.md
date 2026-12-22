@@ -101,7 +101,7 @@ mcp install agent-skills
 
 ### Interactive Skill Builder
 
-A web-based tool at [googleadsagent.ai/skill-builder](https://googleadsagent.ai) that guides users through creating new skills:
+A web-based tool at [googleadsagent.ai/skill-builder](https://ahmeego.com) that guides users through creating new skills:
 - Step-by-step SKILL.md wizard
 - Real-time format validation
 - AI-assisted instruction generation

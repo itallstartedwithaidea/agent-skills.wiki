@@ -34,7 +34,7 @@ The following repositories provided inspiration, patterns, and foundational know
 
 ### The googleadsagent.ai™ Team
 
-Agent Skills™ was created and is maintained by the engineering team at [googleadsagent.ai™](https://googleadsagent.ai). The Buddy™ Agent — the intelligent orchestrator that powers the platform — was the original testing ground for every skill in this library.
+Agent Skills™ was created and is maintained by the engineering team at [googleadsagent.ai™](https://ahmeego.com). The Buddy™ Agent — the intelligent orchestrator that powers the platform — was the original testing ground for every skill in this library.
 
 ### The Open-Source AI Community
 

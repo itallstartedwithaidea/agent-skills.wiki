@@ -11,7 +11,7 @@
 | 기여자 | 역할 |
 |--------|------|
 | [itallstartedwithaidea](https://github.com/itallstartedwithaidea) | 창시자 및 리드 개발자 |
-| [googleadsagent.ai](https://googleadsagent.ai) | 후원 조직 |
+| [ahmeego.com](https://ahmeego.com) | 후원 조직 |
 
 ## 사용된 기술
 

@@ -82,4 +82,4 @@ graph TD
 
 ---
 
-*由[googleadsagent.ai™](https://googleadsagent.ai)提供支持 — [itallstartedwithaidea](https://github.com/itallstartedwithaidea)创建*
+*由[googleadsagent.ai™](https://ahmeego.com)提供支持 — [itallstartedwithaidea](https://github.com/itallstartedwithaidea)创建*

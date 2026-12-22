@@ -33,4 +33,4 @@
 
 ---
 
-*Powered by [googleadsagent.ai™](https://googleadsagent.ai)*
+*Powered by [googleadsagent.ai™](https://ahmeego.com)*

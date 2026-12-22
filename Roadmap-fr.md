@@ -72,4 +72,4 @@ gantt
 
 ---
 
-*Retour à l'[Accueil](Home-fr) | Propulsé par [googleadsagent.ai™](https://googleadsagent.ai)*
+*Retour à l'[Accueil](Home-fr) | Propulsé par [googleadsagent.ai™](https://ahmeego.com)*

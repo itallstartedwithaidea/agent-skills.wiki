@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-Find answers to the most common questions about Agent Skills™, the [googleadsagent.ai™](https://googleadsagent.ai) platform, skill installation, and contributing.
+Find answers to the most common questions about Agent Skills™, the [googleadsagent.ai™](https://ahmeego.com) platform, skill installation, and contributing.
 
 ---
 
@@ -16,21 +16,21 @@ Agent Skills™ is not a prompt library. Key differences:
 
 - **Structured format** — Skills follow a strict `SKILL.md` specification with required sections, not ad-hoc prompts.
 - **Agent-native** — Skills are designed for autonomous agents, not human copy-paste. Agents discover and activate them automatically.
-- **Production-proven** — Every skill is tested in production at [googleadsagent.ai™](https://googleadsagent.ai), not just in demos.
+- **Production-proven** — Every skill is tested in production at [googleadsagent.ai™](https://ahmeego.com), not just in demos.
 - **Multi-platform** — Skills work across Claude Code, Cursor, Codex, and Gemini CLI with zero modification.
 - **Categorized and curated** — 87+ skills organized into 10 categories with consistent quality standards.
 
 ### Is Agent Skills™ free?
 
-Yes. Agent Skills™ is open source under the MIT License. You can use, modify, and distribute the skills freely. The [googleadsagent.ai™](https://googleadsagent.ai) platform (which uses these skills in production) has its own pricing.
+Yes. Agent Skills™ is open source under the MIT License. You can use, modify, and distribute the skills freely. The [googleadsagent.ai™](https://ahmeego.com) platform (which uses these skills in production) has its own pricing.
 
 ### Who maintains Agent Skills™?
 
-Agent Skills™ is maintained by the [googleadsagent.ai™](https://googleadsagent.ai) engineering team and the open-source community. The project was created by [itallstartedwithaidea](https://github.com/itallstartedwithaidea).
+Agent Skills™ is maintained by the [googleadsagent.ai™](https://ahmeego.com) engineering team and the open-source community. The project was created by [itallstartedwithaidea](https://github.com/itallstartedwithaidea).
 
 ### What is the relationship between Agent Skills™ and googleadsagent.ai™?
 
-Agent Skills™ is the open-source skills library. [googleadsagent.ai™](https://googleadsagent.ai) is the commercial platform that uses these skills in production via the Buddy™ Agent. Think of Agent Skills™ as the engine and googleadsagent.ai™ as the car.
+Agent Skills™ is the open-source skills library. [googleadsagent.ai™](https://ahmeego.com) is the commercial platform that uses these skills in production via the Buddy™ Agent. Think of Agent Skills™ as the engine and googleadsagent.ai™ as the car.
 
 ---
 
@@ -82,7 +82,7 @@ No. You can install and use Agent Skills™ without a Google Ads account. The Go
 
 ### Can Agent Skills™ actually manage my Google Ads campaigns?
 
-When used through the [googleadsagent.ai™](https://googleadsagent.ai) platform with the Buddy™ Agent, yes — the skills can read your account data, generate recommendations, and execute changes via the Google Ads API. When used standalone (e.g., in Cursor or Claude Code without the MCP server), the skills provide expert guidance but cannot directly access the API.
+When used through the [googleadsagent.ai™](https://ahmeego.com) platform with the Buddy™ Agent, yes — the skills can read your account data, generate recommendations, and execute changes via the Google Ads API. When used standalone (e.g., in Cursor or Claude Code without the MCP server), the skills provide expert guidance but cannot directly access the API.
 
 ### Will Agent Skills™ change my campaigns without permission?
 
@@ -193,7 +193,7 @@ Yes. Agent Skills™ consists of markdown instruction files — there is no exec
 
 ### What data does googleadsagent.ai™ collect?
 
-When using the [googleadsagent.ai™](https://googleadsagent.ai) platform, the Buddy™ Agent processes Google Ads account data to provide recommendations. All data is:
+When using the [googleadsagent.ai™](https://ahmeego.com) platform, the Buddy™ Agent processes Google Ads account data to provide recommendations. All data is:
 - Encrypted in transit (TLS 1.3) and at rest (AES-256)
 - Stored on Cloudflare's SOC 2 compliant infrastructure
 - Never shared with third parties
@@ -240,4 +240,4 @@ See the full [Contributing Guide](Contributing). The most impactful contribution
 
 Yes. Agent Skills™ is MIT licensed, so you can use it in commercial and non-commercial products without restriction. Attribution is appreciated but not required.
 
-> **Still have questions?** [Open a discussion](https://github.com/itallstartedwithaidea/agent-skills/discussions) on GitHub or visit [googleadsagent.ai™](https://googleadsagent.ai).
+> **Still have questions?** [Open a discussion](https://github.com/itallstartedwithaidea/agent-skills/discussions) on GitHub or visit [googleadsagent.ai™](https://ahmeego.com).

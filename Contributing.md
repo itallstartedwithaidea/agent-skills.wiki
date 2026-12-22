@@ -2,7 +2,7 @@
 
 Thank you for your interest in contributing to Agent Skills™! Whether you're adding a new skill, translating existing skills, improving documentation, or reporting bugs — every contribution makes the library better for the entire community.
 
-Agent Skills™ is maintained by the [googleadsagent.ai™](https://googleadsagent.ai) team and the open-source community.
+Agent Skills™ is maintained by the [googleadsagent.ai™](https://ahmeego.com) team and the open-source community.
 
 ---
 

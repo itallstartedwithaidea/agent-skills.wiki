@@ -11,7 +11,7 @@
 | Bijdrager | Rol |
 |-----------|-----|
 | [itallstartedwithaidea](https://github.com/itallstartedwithaidea) | Maker en hoofdontwikkelaar |
-| [googleadsagent.ai](https://googleadsagent.ai) | Sponsorende organisatie |
+| [ahmeego.com](https://ahmeego.com) | Sponsorende organisatie |
 
 ## Gebouwd Met
 

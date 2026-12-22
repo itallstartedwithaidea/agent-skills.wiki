@@ -99,4 +99,4 @@ El enrutador analiza la complejidad de cada solicitud y selecciona automáticame
 
 ---
 
-*Volver al [Inicio](Home-es) | Impulsado por [googleadsagent.ai™](https://googleadsagent.ai)*
+*Volver al [Inicio](Home-es) | Impulsado por [googleadsagent.ai™](https://ahmeego.com)*

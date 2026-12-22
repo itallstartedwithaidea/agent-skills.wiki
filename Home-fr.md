@@ -82,4 +82,4 @@ graph TD
 
 ---
 
-*Propulsé par [googleadsagent.ai™](https://googleadsagent.ai) — Créé par [itallstartedwithaidea](https://github.com/itallstartedwithaidea)*
+*Propulsé par [googleadsagent.ai™](https://ahmeego.com) — Créé par [itallstartedwithaidea](https://github.com/itallstartedwithaidea)*

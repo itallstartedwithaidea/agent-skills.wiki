@@ -4,7 +4,7 @@
 
 # Agent Skills™ — Авторитетная Библиотека Навыков ИИ-Агентов для Google Ads
 
-> **87+ производственных навыков для ИИ-агентов** — Google Ads, оптимизация кампаний, техники Claude Mythos и многое другое — от [googleadsagent.ai™](https://googleadsagent.ai)
+> **87+ производственных навыков для ИИ-агентов** — Google Ads, оптимизация кампаний, техники Claude Mythos и многое другое — от [googleadsagent.ai™](https://ahmeego.com)
 
 [![Buddy™ Agent](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/buddy-agent.png)](Architecture)
 
@@ -87,4 +87,4 @@ Agent Skills™ поддерживает интеллектуальную мар
 
 ---
 
-*Поддерживается [itallstartedwithaidea](https://github.com/itallstartedwithaidea) · Работает на [googleadsagent.ai™](https://googleadsagent.ai)*
+*Поддерживается [itallstartedwithaidea](https://github.com/itallstartedwithaidea) · Работает на [googleadsagent.ai™](https://ahmeego.com)*

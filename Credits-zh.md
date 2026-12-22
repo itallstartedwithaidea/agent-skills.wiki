@@ -8,7 +8,7 @@ Agent Skills™是集体努力的成果。本页面感谢为其存在做出贡�
 
 ## 创始人
 
-**[itallstartedwithaidea](https://github.com/itallstartedwithaidea)** — Agent Skills™和[googleadsagent.ai™](https://googleadsagent.ai)的创建者和主要维护者。
+**[itallstartedwithaidea](https://github.com/itallstartedwithaidea)** — Agent Skills™和[googleadsagent.ai™](https://ahmeego.com)的创建者和主要维护者。
 
 ## 贡献者
 
@@ -62,4 +62,4 @@ Agent Skills™以[MIT许可证](https://opensource.org/licenses/MIT)发布。�
 
 ---
 
-*返回[首页](Home-zh) | 由[googleadsagent.ai™](https://googleadsagent.ai)提供支持*
+*返回[首页](Home-zh) | 由[googleadsagent.ai™](https://ahmeego.com)提供支持*

@@ -8,7 +8,7 @@ Agent Skills™ es el resultado de un esfuerzo colectivo. Esta página reconoce 
 
 ## Creador
 
-**[itallstartedwithaidea](https://github.com/itallstartedwithaidea)** — Creador y mantenedor principal de Agent Skills™ y [googleadsagent.ai™](https://googleadsagent.ai).
+**[itallstartedwithaidea](https://github.com/itallstartedwithaidea)** — Creador y mantenedor principal de Agent Skills™ y [googleadsagent.ai™](https://ahmeego.com).
 
 ## Contribuidores
 
@@ -62,4 +62,4 @@ Gracias a la comunidad open source y a los primeros usuarios que proporcionaron 
 
 ---
 
-*Volver al [Inicio](Home-es) | Impulsado por [googleadsagent.ai™](https://googleadsagent.ai)*
+*Volver al [Inicio](Home-es) | Impulsado por [googleadsagent.ai™](https://ahmeego.com)*

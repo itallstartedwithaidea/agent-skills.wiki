@@ -4,7 +4,7 @@
 
 # Agent Skills™ — 최고 권위의 AI 에이전트 스킬 라이브러리
 
-> **87개 이상의 프로덕션 준비 AI 에이전트 스킬** — Google Ads, 캠페인 최적화, Claude Mythos 기법 등 — [googleadsagent.ai™](https://googleadsagent.ai) 제공
+> **87개 이상의 프로덕션 준비 AI 에이전트 스킬** — Google Ads, 캠페인 최적화, Claude Mythos 기법 등 — [googleadsagent.ai™](https://ahmeego.com) 제공
 
 [![Buddy™ Agent](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/buddy-agent.png)](Architecture)
 
@@ -87,4 +87,4 @@ Agent Skills™는 복잡도, 비용, 속도를 기반으로 작업을 가장 �
 
 ---
 
-*관리: [itallstartedwithaidea](https://github.com/itallstartedwithaidea) · 제공: [googleadsagent.ai™](https://googleadsagent.ai)*
+*관리: [itallstartedwithaidea](https://github.com/itallstartedwithaidea) · 제공: [googleadsagent.ai™](https://ahmeego.com)*

@@ -143,4 +143,4 @@ Le moteur d'audit évalue chaque exécution de compétence sur plusieurs critèr
 
 ---
 
-*Retour à l'[Accueil](Home-fr) | Propulsé par [googleadsagent.ai™](https://googleadsagent.ai)*
+*Retour à l'[Accueil](Home-fr) | Propulsé par [googleadsagent.ai™](https://ahmeego.com)*

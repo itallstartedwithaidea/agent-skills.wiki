@@ -2,7 +2,7 @@
 
 **English** | [Français](Home-fr) | [Español](Home-es) | [中文](Home-zh) | [Nederlands](Home-nl) | [Русский](Home-ru) | [한국어](Home-ko)
 
-**Agent Skills™** is the premier open-source skills library powering [googleadsagent.ai™](https://googleadsagent.ai), the AI-powered Google Ads management platform trusted by advertisers worldwide. With **87+ production-ready skills** spanning **10 categories** and **7 languages**, Agent Skills™ transforms any compatible AI coding agent — including Claude Code, Cursor, Codex, and Gemini CLI — into a domain expert capable of managing Google Ads campaigns, engineering AI agents, conducting scientific research, and much more.
+**Agent Skills™** is the premier open-source skills library powering [googleadsagent.ai™](https://ahmeego.com), the AI-powered Google Ads management platform trusted by advertisers worldwide. With **87+ production-ready skills** spanning **10 categories** and **7 languages**, Agent Skills™ transforms any compatible AI coding agent — including Claude Code, Cursor, Codex, and Gemini CLI — into a domain expert capable of managing Google Ads campaigns, engineering AI agents, conducting scientific research, and much more.
 
 ![Buddy™ Agent — the intelligent orchestrator powering googleadsagent.ai™](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/buddy-agent.png)
 
@@ -11,7 +11,7 @@
 ## Why Agent Skills™?
 
 - **Comprehensive** — 87+ meticulously crafted skills across 10 categories, from Google Ads campaign optimization to advanced cognitive architectures. Every skill ships with structured instructions, use-case triggers, platform compatibility metadata, and real-world examples.
-- **Production-Proven** — These are not theoretical exercises. Agent Skills™ powers the live [googleadsagent.ai™](https://googleadsagent.ai) platform, where the Buddy™ Agent orchestrates Google Ads management for real advertisers with real budgets every single day.
+- **Production-Proven** — These are not theoretical exercises. Agent Skills™ powers the live [googleadsagent.ai™](https://ahmeego.com) platform, where the Buddy™ Agent orchestrates Google Ads management for real advertisers with real budgets every single day.
 - **Universal** — Agent Skills™ works across every major AI agent platform. Whether you use Claude Code, Cursor, OpenAI Codex, or Gemini CLI, skills are automatically discovered and activated with zero configuration.
 
 ---
@@ -115,7 +115,7 @@ npx skills add itallstartedwithaidea/agent-skills
 
 ## The googleadsagent.ai™ Platform
 
-[googleadsagent.ai™](https://googleadsagent.ai) is the AI-powered Google Ads management platform built on Agent Skills™. It features the **Buddy™ Agent** — an intelligent orchestrator that combines multi-model routing, persistent memory, and the full suite of Google Ads skills to deliver autonomous campaign management.
+[googleadsagent.ai™](https://ahmeego.com) is the AI-powered Google Ads management platform built on Agent Skills™. It features the **Buddy™ Agent** — an intelligent orchestrator that combines multi-model routing, persistent memory, and the full suite of Google Ads skills to deliver autonomous campaign management.
 
 ![googleadsagent.ai™ Homepage](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/homepage.png)
 
@@ -137,3 +137,13 @@ Agent Skills™ is open source under the MIT License. We welcome contributions o
 - **Star the repo** — Show your support on [GitHub](https://github.com/itallstartedwithaidea/agent-skills).
 
 > See the full list of contributors and acknowledgments on the [Credits](Credits) page.
+
+## Use Buddy without any setup
+
+**[Buddy by Ahmeego](https://ahmeego.com)** is our hosted Google Ads agent. No API keys needed.
+
+- **Inside Claude, Cursor or Gemini CLI:** add the connector `https://mcp.ahmeego.com/mcp` and sign in with Google ([setup guide](https://ahmeego.com/docs/mcp/))
+- **On the web:** [ahmeego.com](https://ahmeego.com)
+- **On your phone:** [iPhone and Android](https://ahmeego.com/apps/)
+
+Buddy reads Google Ads, Analytics and Search Console, and shows you every change before it is made.

@@ -4,7 +4,7 @@
 
 # Agent Skills™ — De Definitieve AI Agent Vaardigheden Bibliotheek voor Google Ads
 
-> **87+ productieklare AI-agentvaardigheden** voor Google Ads, campagneoptimalisatie, Claude Mythos-technieken en nog veel meer — samengesteld door [googleadsagent.ai™](https://googleadsagent.ai)
+> **87+ productieklare AI-agentvaardigheden** voor Google Ads, campagneoptimalisatie, Claude Mythos-technieken en nog veel meer — samengesteld door [googleadsagent.ai™](https://ahmeego.com)
 
 [![Buddy™ Agent](https://raw.githubusercontent.com/itallstartedwithaidea/agent-skills/main/assets/screenshots/buddy-agent.png)](Architecture)
 
@@ -87,4 +87,4 @@ Agent Skills™ ondersteunt intelligente model-routering, waarbij taken automati
 
 ---
 
-*Onderhouden door [itallstartedwithaidea](https://github.com/itallstartedwithaidea) · Aangedreven door [googleadsagent.ai™](https://googleadsagent.ai)*
+*Onderhouden door [itallstartedwithaidea](https://github.com/itallstartedwithaidea) · Aangedreven door [googleadsagent.ai™](https://ahmeego.com)*

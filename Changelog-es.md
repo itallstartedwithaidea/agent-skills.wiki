@@ -71,4 +71,4 @@ Todos los cambios notables de Agent Skills™ se documentan aquí. Este proyecto
 
 ---
 
-*Volver al [Inicio](Home-es) | [Hoja de Ruta](Roadmap-es) | Impulsado por [googleadsagent.ai™](https://googleadsagent.ai)*
+*Volver al [Inicio](Home-es) | [Hoja de Ruta](Roadmap-es) | Impulsado por [googleadsagent.ai™](https://ahmeego.com)*

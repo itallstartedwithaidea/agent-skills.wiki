@@ -71,4 +71,4 @@ Toutes les modifications notables d'Agent Skills™ sont documentées ici. Ce pr
 
 ---
 
-*Retour à l'[Accueil](Home-fr) | [Feuille de Route](Roadmap-fr) | Propulsé par [googleadsagent.ai™](https://googleadsagent.ai)*
+*Retour à l'[Accueil](Home-fr) | [Feuille de Route](Roadmap-fr) | Propulsé par [googleadsagent.ai™](https://ahmeego.com)*
